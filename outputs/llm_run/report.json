@@ -1,0 +1,2212 @@
+{
+  "meta": {
+    "dataset": "hotpot_mini.json",
+    "mode": "openai",
+    "num_records": 216,
+    "agents": [
+      "react",
+      "reflexion"
+    ]
+  },
+  "summary": {
+    "react": {
+      "count": 108,
+      "em": 0.9537,
+      "avg_attempts": 1,
+      "avg_token_estimate": 659.65,
+      "avg_latency_ms": 2081.36
+    },
+    "reflexion": {
+      "count": 108,
+      "em": 0.9815,
+      "avg_attempts": 1.0463,
+      "avg_token_estimate": 725.86,
+      "avg_latency_ms": 2255.31
+    },
+    "delta_reflexion_minus_react": {
+      "em_abs": 0.0278,
+      "attempts_abs": 0.0463,
+      "tokens_abs": 66.21,
+      "latency_abs": 173.95
+    }
+  },
+  "failure_modes": {
+    "react": {
+      "none": 103,
+      "wrong_final_answer": 5
+    },
+    "reflexion": {
+      "none": 106,
+      "wrong_final_answer": 2
+    }
+  },
+  "examples": [
+    {
+      "qid": "hp1",
+      "agent_type": "react",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "The author of The Hobbit, J. R. R. Tolkien, taught at Oxford University.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2",
+      "agent_type": "react",
+      "gold_answer": "River Thames",
+      "predicted_answer": "Ada Lovelace was born in London, England. London is crossed by the River Thames. Therefore, the river that flows through the city where Ada Lovelace was born is the **River Thames**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3",
+      "agent_type": "react",
+      "gold_answer": "violin",
+      "predicted_answer": "The composer of The Four Seasons, Antonio Vivaldi, was a virtuoso violinist. This indicates that he mainly played the violin.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4",
+      "agent_type": "react",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "The country whose capital is Lima is Peru. From the context, we know that Peru borders the Pacific Ocean. Therefore, the Pacific Ocean is the ocean that borders the country whose capital is Lima. \n\nAnswer: Pacific Ocean",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5",
+      "agent_type": "react",
+      "gold_answer": "mathematics",
+      "predicted_answer": "Isaac Newton, who formulated the three laws of motion, studied physics and mathematics in addition to physics.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6",
+      "agent_type": "react",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "Petra is located in Jordan. Jordan borders the Dead Sea to the west. Therefore, the sea that borders the country where Petra is located is the Dead Sea.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7",
+      "agent_type": "react",
+      "gold_answer": "Romance",
+      "predicted_answer": "The primary language of Brazil is Portuguese, which belongs to the Romance language family.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8",
+      "agent_type": "react",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "The highest mountain in the country whose capital is Kathmandu is Mount Everest. Mount Everest is part of the Himalayas mountain range. Therefore, the mountain range that contains the highest mountain in the country with Kathmandu as its capital is the Himalayas.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp9",
+      "agent_type": "react",
+      "gold_answer": "Italy",
+      "predicted_answer": "Napoleon Bonaparte was first exiled to the island of Elba, which belongs to the modern-day country of Italy.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp10",
+      "agent_type": "react",
+      "gold_answer": "84",
+      "predicted_answer": "Marie Curie coined the term radioactivity and discovered two new elements, Polonium and Radium. The element discovered by Marie Curie, who coined the term radioactivity, has an atomic number of 84.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp11",
+      "agent_type": "react",
+      "gold_answer": "Lima",
+      "predicted_answer": "The source of the Amazon River is located in Peru. The capital of Peru is Lima. \n\nTherefore, the capital of the country where the source of the Amazon River is located is Lima.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp12",
+      "agent_type": "react",
+      "gold_answer": "1853",
+      "predicted_answer": "The painter of The Starry Night, Vincent van Gogh, was born on 30 March 1853. \n\nTherefore, Vincent van Gogh was born in 1853.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp13",
+      "agent_type": "react",
+      "gold_answer": "Kingston",
+      "predicted_answer": "The world record holder in the 100 metres sprint is Usain Bolt, who represents Jamaica. From the context, we know that Kingston is the capital and largest city of Jamaica. Therefore, the capital of the country represented by the world record holder in the 100 metres sprint is Kingston.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp14",
+      "agent_type": "react",
+      "gold_answer": "Dutch",
+      "predicted_answer": "The creator of the programming language named after a British comedy troupe is Dutch.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp15",
+      "agent_type": "react",
+      "gold_answer": "Duke University",
+      "predicted_answer": "The current CEO of Apple Inc., Tim Cook, attended Duke University for his Master of Business Administration (MBA) degree.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp16",
+      "agent_type": "react",
+      "gold_answer": "Ayrshire, Scotland",
+      "predicted_answer": "The scientist who discovered penicillin, Alexander Fleming, was born at Lochfield farm near Darvel, in Ayrshire, Scotland.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp17",
+      "agent_type": "react",
+      "gold_answer": "1781",
+      "predicted_answer": "The magnum opus of the philosopher from K\u00f6nigsberg, Immanuel Kant, was published in 1781.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp18",
+      "agent_type": "react",
+      "gold_answer": "Chris Columbus",
+      "predicted_answer": "The film adaptation of the first Harry Potter book, \"Harry Potter and the Philosopher's Stone\" (also known as \"Harry Potter and the Sorcerer's Stone\" in the US), was directed by Chris Columbus.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp19",
+      "agent_type": "react",
+      "gold_answer": "War of 1812",
+      "predicted_answer": "The author of 'The Star-Spangled Banner', Francis Scott Key, was inspired during the Battle of Baltimore, which was part of the War of 1812.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp20",
+      "agent_type": "react",
+      "gold_answer": "258",
+      "predicted_answer": "The element named after the creator of the periodic table is Mendelevium, which has the atomic number 101. The most stable isotope of Mendelevium is mendelevium-258, which has a half-life of 51.5 days. To determine the atomic mass of Mendelevium-258, we need to look up its atomic mass in a periodic table or scientific source, as it is not provided in the given context.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp21",
+      "agent_type": "react",
+      "gold_answer": "Africa",
+      "predicted_answer": "The country that is home to Mount Kilimanjaro is located in the continent of Africa.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp22",
+      "agent_type": "react",
+      "gold_answer": "The Louvre",
+      "predicted_answer": "The famous sculpture created by Alexandros of Antioch is the Venus de Milo. This sculpture is housed in The Louvre Museum in Paris, France.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp23",
+      "agent_type": "react",
+      "gold_answer": "53,400",
+      "predicted_answer": "The team managed by Pep Guardiola, Manchester City, plays its home games at the Etihad Stadium. The capacity of the Etihad Stadium is 53,400.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp24",
+      "agent_type": "react",
+      "gold_answer": "Scott McNealy",
+      "predicted_answer": "The company that originally developed the Java programming language was Sun Microsystems, Inc. This company was founded in 1982 by Scott McNealy, Andy Bechtolsheim, Vinod Khosla, and Bill Joy.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp25",
+      "agent_type": "react",
+      "gold_answer": "Aerospace",
+      "predicted_answer": "SpaceX, led by Elon Musk, is in the aerospace industry and manufactures the Falcon 9 rocket.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp26",
+      "agent_type": "react",
+      "gold_answer": "Mosquitoes",
+      "predicted_answer": "Ronald Ross studied the transmission of malaria when he won the Nobel Prize. The disease is most commonly transmitted by an infected female Anopheles mosquito. Therefore, the vector that transmits the disease studied by Ronald Ross is the female Anopheles mosquito.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp27",
+      "agent_type": "react",
+      "gold_answer": "Zeno of Citium",
+      "predicted_answer": "The founder of the philosophical school that taught in the Stoa Poikile is Zeno of Citium.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp28",
+      "agent_type": "react",
+      "gold_answer": "John Williams",
+      "predicted_answer": "The score for the 1993 film directed by Steven Spielberg about cloned dinosaurs, \"Jurassic Park,\" was composed by John Williams.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp29",
+      "agent_type": "react",
+      "gold_answer": "Meuse",
+      "predicted_answer": "The Battle of Waterloo took place in present-day Belgium. The context mentions that the longest river flowing through Belgium is the Meuse. Therefore, the longest river in the country where the Battle of Waterloo took place is the Meuse.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp30",
+      "agent_type": "react",
+      "gold_answer": "Gravity",
+      "predicted_answer": "The physicist who wrote 'Principia Mathematica' formulated the laws of classical mechanics, including Newton's laws of motion and Newton's law of universal gravitation which defines the fundamental force of gravity.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp31",
+      "agent_type": "react",
+      "gold_answer": "Italian",
+      "predicted_answer": "The official language spoken in the city of Rome, where the Colosseum is located, is Italian.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp32",
+      "agent_type": "react",
+      "gold_answer": "Modernism",
+      "predicted_answer": "The author of \"The Metamorphosis,\" Franz Kafka, belonged to the Modernism literary movement.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp33",
+      "agent_type": "react",
+      "gold_answer": "The Packers",
+      "predicted_answer": "The team that won the first Super Bowl, known as Super Bowl I, was the Green Bay Packers. They are commonly known as the Packers.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp34",
+      "agent_type": "react",
+      "gold_answer": "Satya Nadella",
+      "predicted_answer": "Microsoft acquired GitHub in 2018 for $7.5 billion. The CEO of Microsoft Corporation, the company that acquired GitHub, is Satya Nadella.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp35",
+      "agent_type": "react",
+      "gold_answer": "Euro",
+      "predicted_answer": "The headquarters of the European Central Bank (ECB) is located in Frankfurt, Germany. Germany is a country in Central Europe that uses the Euro as its official currency. Therefore, the currency used in the country where the headquarters of the European Central Bank is located is the Euro. \n\nFinal Answer: Euro",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp36",
+      "agent_type": "react",
+      "gold_answer": "Brain",
+      "predicted_answer": "Alois Alzheimer's discovery, later identified as Alzheimer's disease, primarily affects the brain. The disease process of Alzheimer's disease is associated with the formation of plaques and neurofibrillary tangles in the brain, leading to neurodegeneration and cognitive decline.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp37",
+      "agent_type": "react",
+      "gold_answer": "Tripitaka",
+      "predicted_answer": "The core text of the religion founded by Siddhartha Gautama, also known as the Buddha, is known as the Tripitaka or Pali Canon.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp38",
+      "agent_type": "react",
+      "gold_answer": "Leonardo DiCaprio",
+      "predicted_answer": "The lead character in the movie directed by Christopher Nolan about dream infiltration is Dom Cobb, who was played by Leonardo DiCaprio.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp39",
+      "agent_type": "react",
+      "gold_answer": "Roman Republic",
+      "predicted_answer": "Julius Caesar, the leader who was assassinated on the Ides of March, was a ruler of the Roman Republic.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp40",
+      "agent_type": "react",
+      "gold_answer": "Yellow dwarf",
+      "predicted_answer": "Nicolaus Copernicus studied a model of the universe that placed the Sun at its center. The context document mentions that the Sun is a G-type main-sequence star, informally referred to as a yellow dwarf. Therefore, the type of star located at the center of the solar system studied by Nicolaus Copernicus is a G-type main-sequence star, specifically a yellow dwarf.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp41",
+      "agent_type": "react",
+      "gold_answer": "Sierra Nevada",
+      "predicted_answer": "The city of Las Vegas is situated within the greater Mojave Desert. The Mojave Desert is bounded by the Sierra Nevada mountain range to the west. Therefore, the mountain range that borders the desert where the city of Las Vegas is located is the Sierra Nevada mountain range. \n\n**Answer: Sierra Nevada mountain range**",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp42",
+      "agent_type": "react",
+      "gold_answer": "Austrian",
+      "predicted_answer": "The composer who wrote the opera \"The Magic Flute\" is Wolfgang Amadeus Mozart, who was Austrian.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp43",
+      "agent_type": "react",
+      "gold_answer": "22",
+      "predicted_answer": "Rafael Nadal, the Spanish tennis player known as the 'King of Clay', has won a total of 22 Grand Slam men's singles titles over the course of his career.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp44",
+      "agent_type": "react",
+      "gold_answer": "Linus Torvalds",
+      "predicted_answer": "The operating system kernel that Android is based on was designed by Linus Torvalds.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp45",
+      "agent_type": "react",
+      "gold_answer": "Jeff Bezos",
+      "predicted_answer": "The e-commerce company headquartered in Seattle that started as an online bookstore was founded by Jeff Bezos.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp46",
+      "agent_type": "react",
+      "gold_answer": "Down syndrome",
+      "predicted_answer": "The common name for the condition caused by an extra copy of chromosome 21 is Down syndrome.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp47",
+      "agent_type": "react",
+      "gold_answer": "Inaction or effortless action",
+      "predicted_answer": "The English translation of the core concept 'Wu wei' in the religion founded by Laozi is \"non-action\" or \"non-doing.\"",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp48",
+      "agent_type": "react",
+      "gold_answer": "George Orwell",
+      "predicted_answer": "The dystopian novel '1984' was written by George Orwell, whose real name was Eric Arthur Blair.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp49",
+      "agent_type": "react",
+      "gold_answer": "Tudor period",
+      "predicted_answer": "Henry VIII, the King of England known for having six wives, belonged to the Tudor period in English history.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp50",
+      "agent_type": "react",
+      "gold_answer": "H2O",
+      "predicted_answer": "The compound essential to life that expands when it freezes is water. Its chemical formula is H2O, meaning each water molecule contains one oxygen atom and two hydrogen atoms connected by covalent bonds.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp51",
+      "agent_type": "react",
+      "gold_answer": "Indian Ocean",
+      "predicted_answer": "The island country of Madagascar is located in the Indian Ocean. This information is provided in the context document which states that Madagascar is situated off the southeastern coast of Africa and is completely surrounded by the Indian Ocean.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp52",
+      "agent_type": "react",
+      "gold_answer": "Leonardo da Vinci",
+      "predicted_answer": "The Last Supper housed in the convent of Santa Maria delle Grazie was painted by Leonardo da Vinci.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp53",
+      "agent_type": "react",
+      "gold_answer": "Six",
+      "predicted_answer": "Wayne Gretzky spent most of his career in the National Hockey League (NHL). In the NHL, during regular play, each team has six players on the ice at a time: three forwards, two defensemen, and one goaltender. Therefore, there are six players on the ice for one team during regular play in the NHL.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp54",
+      "agent_type": "react",
+      "gold_answer": "Swift",
+      "predicted_answer": "The programming language developed by Apple in 2014 is called Swift.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp55",
+      "agent_type": "react",
+      "gold_answer": "Warren Buffett",
+      "predicted_answer": "The founder of the multinational conglomerate headquartered in Omaha, Nebraska is Warren Buffett.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp56",
+      "agent_type": "react",
+      "gold_answer": "Pancreas",
+      "predicted_answer": "The hormone discovered by Frederick Banting that regulates blood sugar is insulin. Insulin is produced by the beta cells of the pancreatic islets.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp57",
+      "agent_type": "react",
+      "gold_answer": "Plato",
+      "predicted_answer": "The Socratic dialogue 'The Republic', concerning justice, was authored by Plato.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp58",
+      "agent_type": "react",
+      "gold_answer": "Robert Zemeckis",
+      "predicted_answer": "The 1994 film starring Tom Hanks as a slow-witted man from Alabama was directed by Robert Zemeckis.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp59",
+      "agent_type": "react",
+      "gold_answer": "Iraq",
+      "predicted_answer": "Alexander the Great died in the city of Babylon. The ruins of Babylon are located in present-day Hillah, Babil Governorate, Iraq.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp60",
+      "agent_type": "react",
+      "gold_answer": "Mars",
+      "predicted_answer": "The planet known as the Red Planet and has a moon named Phobos is Mars. Mars is often referred to as the 'Red Planet' due to the effect of the iron oxide prevalent on its surface. Phobos is one of the two natural satellites of Mars, with the other being Deimos.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp61",
+      "agent_type": "react",
+      "gold_answer": "Canberra",
+      "predicted_answer": "The Great Barrier Reef is located off the coast of Queensland, Australia. The capital city of Australia is Canberra. Therefore, the capital of the country where the Great Barrier Reef is located is Canberra.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp62",
+      "agent_type": "react",
+      "gold_answer": "Pablo Picasso",
+      "predicted_answer": "The painting 'Guernica' in response to the bombing of a Basque town was created by the Spanish artist Pablo Picasso.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp63",
+      "agent_type": "react",
+      "gold_answer": "American",
+      "predicted_answer": "The golfer who won the Masters Tournament in 1997 is Tiger Woods, who is of American nationality.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp64",
+      "agent_type": "react",
+      "gold_answer": "Tim Berners-Lee",
+      "predicted_answer": "Tim Berners-Lee invented the World Wide Web while working at CERN.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp65",
+      "agent_type": "react",
+      "gold_answer": "Computers and technology",
+      "predicted_answer": "The primary product of the American company originally incorporated as 'Computing-Tabulating-Recording Company' is record-keeping and measuring systems. This company later became known as International Business Machines (IBM) and is now recognized for its computers and enterprise technology.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp66",
+      "agent_type": "react",
+      "gold_answer": "Multiple sclerosis",
+      "predicted_answer": "The medical term for the disease characterized by the demyelination of the central nervous system is \"multiple sclerosis (MS).\"",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp67",
+      "agent_type": "react",
+      "gold_answer": "Albert Camus",
+      "predicted_answer": "The author of the existentialist philosophical essay 'The Myth of Sisyphus' is Albert Camus.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp68",
+      "agent_type": "react",
+      "gold_answer": "Westeros",
+      "predicted_answer": "The fictional continent where the 'A Song of Ice and Fire' series predominantly takes place is Westeros.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp69",
+      "agent_type": "react",
+      "gold_answer": "Andrew Johnson",
+      "predicted_answer": "Based on the provided context, the first President of the United States to be impeached was Andrew Johnson. He was impeached by the House of Representatives in 1868.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp70",
+      "agent_type": "react",
+      "gold_answer": "Uncertainty principle",
+      "predicted_answer": "Werner Heisenberg formulated the Uncertainty Principle in 1927 in the field of quantum mechanics.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp71",
+      "agent_type": "react",
+      "gold_answer": "The Andes",
+      "predicted_answer": "The Andes mountain range spans the country whose capital is Santiago. This mountain range forms the eastern border of Chile, which is where Santiago, the capital city, is located.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp72",
+      "agent_type": "react",
+      "gold_answer": "Pyotr Ilyich Tchaikovsky",
+      "predicted_answer": "The ballet \"The Nutcracker\" was composed by Pyotr Ilyich Tchaikovsky.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp73",
+      "agent_type": "react",
+      "gold_answer": "Three",
+      "predicted_answer": "Pel\u00e9 won the FIFA World Cup three times in his career. He achieved this feat in the years 1958, 1962, and 1970, making him the only player to have won the World Cup three times.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp74",
+      "agent_type": "react",
+      "gold_answer": "Meta (Facebook)",
+      "predicted_answer": "In 2014, the virtual reality startup Oculus VR was acquired by Meta Platforms, Inc., which was formerly known as Facebook, Inc.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp75",
+      "agent_type": "react",
+      "gold_answer": "Margaret Thatcher",
+      "predicted_answer": "The female Prime Minister of the United Kingdom known as the 'Iron Lady' was Margaret Thatcher.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp76",
+      "agent_type": "react",
+      "gold_answer": "Nucleus",
+      "predicted_answer": "Rosalind Franklin's work was central to the understanding of the molecular structures of DNA. DNA, which is the genetic material, is located in the cell nucleus in eukaryotic cells, where it forms chromosomes. Therefore, the genetic material discovered by Rosalind Franklin is located in the cell nucleus.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp77",
+      "agent_type": "react",
+      "gold_answer": "Sahara",
+      "predicted_answer": "The largest desert in the continent where the Nile river flows is the Sahara Desert. The Sahara is located on the African continent and is the largest hot desert in the world, covering an area of 9,200,000 square kilometers.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp78",
+      "agent_type": "react",
+      "gold_answer": "Michelangelo",
+      "predicted_answer": "The marble statue of David housed in the Galleria dell'Accademia was sculpted by the Italian artist Michelangelo.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp79",
+      "agent_type": "react",
+      "gold_answer": "United States",
+      "predicted_answer": "The country that won the FIFA Women's World Cup in 2019 is the United States. This information is provided in the context document stating that the United States women's national soccer team won the 2019 tournament in France, making them the most successful team in women's soccer history with four World Cup titles.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp80",
+      "agent_type": "react",
+      "gold_answer": "Android (or ChromeOS)",
+      "predicted_answer": "The company founded by Larry Page and Sergey Brin, Google, develops the mobile operating system Android.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp81",
+      "agent_type": "react",
+      "gold_answer": "Martin Eberhard",
+      "predicted_answer": "Before Elon Musk, the CEO of Tesla was Martin Eberhard.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp82",
+      "agent_type": "react",
+      "gold_answer": "Cholera",
+      "predicted_answer": "John Snow studied cholera to establish the foundations of modern epidemiology.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp83",
+      "agent_type": "react",
+      "gold_answer": "Aristotle",
+      "predicted_answer": "The ancient philosopher who tutored the military leader who conquered the Persian Empire was Aristotle. He tutored Alexander the Great, who went on to create one of the largest empires in history by conquering the entire Persian Empire.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp84",
+      "agent_type": "react",
+      "gold_answer": "Keanu Reeves",
+      "predicted_answer": "The protagonist in the 1999 sci-fi action film 'The Matrix' was portrayed by Keanu Reeves.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp85",
+      "agent_type": "react",
+      "gold_answer": "Magna Carta",
+      "predicted_answer": "The famous document signed by King John of England in 1215 was the Magna Carta. It is a royal charter of rights agreed to by King John at Runnymede on 15 June 1215, drafted by the Archbishop of Canterbury to make peace between the king and a group of rebel barons.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp86",
+      "agent_type": "react",
+      "gold_answer": "Lepton",
+      "predicted_answer": "The electron is classified as a lepton, which is an elementary half-integer spin particle that does not undergo strong interactions. Specifically, the electron belongs to the class of charged leptons, also known as the electron-like leptons.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp87",
+      "agent_type": "react",
+      "gold_answer": "Ottawa",
+      "predicted_answer": "The country that features a maple leaf on its flag is Canada. The capital of Canada is Ottawa. \n\nTherefore, the capital of the country that features a maple leaf on its flag is Ottawa.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp88",
+      "agent_type": "react",
+      "gold_answer": "Salvador Dal\u00ed",
+      "predicted_answer": "The surrealist piece featuring melting clocks titled 'The Persistence of Memory' was painted by artist Salvador Dal\u00ed.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp89",
+      "agent_type": "react",
+      "gold_answer": "Beijing",
+      "predicted_answer": "The city that hosted the Summer Olympic Games in 2008 was Beijing, the capital city of China. The event was officially known as the Games of the XXIX Olympiad and commonly referred to as Beijing 2008.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp90",
+      "agent_type": "react",
+      "gold_answer": "JavaScript",
+      "predicted_answer": "The primary scripting language used to create interactive effects within web browsers is JavaScript. It is the main language used for client-side scripting to develop interactive web effects, as mentioned in the provided context.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp91",
+      "agent_type": "react",
+      "gold_answer": "American Express",
+      "predicted_answer": "The American multinational finance corporation that issues the 'Centurion Card' is American Express. The Centurion Card is an exclusive charge card issued by American Express, available only by invitation and targeted towards ultra-high-net-worth individuals.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp92",
+      "agent_type": "react",
+      "gold_answer": "Mumps virus",
+      "predicted_answer": "The infectious disease characterized by swollen salivary glands known as mumps is caused by the mumps virus (MuV), which is a single-stranded, negative-sense RNA virus in the family Paramyxoviridae. Humans are the only known natural host for this highly contagious virus.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp93",
+      "agent_type": "react",
+      "gold_answer": "Muhammad (or God/Allah)",
+      "predicted_answer": "The primary author of the text that establishes the foundational beliefs of Islam is believed to be God by Muslims. The Quran is considered to be a revelation from God and is the central religious text of Islam. It is believed to have been orally revealed by God to the final prophet, Muhammad.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp94",
+      "agent_type": "react",
+      "gold_answer": "William Shakespeare",
+      "predicted_answer": "The play featuring the characters Montague and Capulet was written by William Shakespeare.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp95",
+      "agent_type": "react",
+      "gold_answer": "Fourth Crusade",
+      "predicted_answer": "The war that featured the siege of a city that was the capital of the Byzantine Empire was the Fourth Crusade. During this war, in April 1204, Constantinople, the capital of the Byzantine Empire, was besieged and sacked by crusader forces, marking the Sack of Constantinople.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp96",
+      "agent_type": "react",
+      "gold_answer": "N",
+      "predicted_answer": "The element that makes up most of the Earth's atmosphere is nitrogen. The chemical symbol for nitrogen is N.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp97",
+      "agent_type": "react",
+      "gold_answer": "North America",
+      "predicted_answer": "The country with the longest coastline in the world is Canada, with a coastline of 202,080 kilometers. Canada is located in North America. Therefore, the country with the longest coastline is located on the continent of North America.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp98",
+      "agent_type": "react",
+      "gold_answer": "Futurism",
+      "predicted_answer": "Filippo Tommaso Marinetti founded the Futurist movement in 1909.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp99",
+      "agent_type": "react",
+      "gold_answer": "Swimming",
+      "predicted_answer": "Michael Phelps won 23 Olympic gold medals in swimming.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp100",
+      "agent_type": "react",
+      "gold_answer": "Linus Torvalds",
+      "predicted_answer": "The creator of the popular operating system known as Linux is Linus Benedict Torvalds.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp101",
+      "agent_type": "react",
+      "gold_answer": "Washington, D.C.",
+      "predicted_answer": "The international financial institution created at the Bretton Woods conference is the World Bank. Its headquarters location is in Washington, D.C., United States, specifically on H Street Northwest.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp102",
+      "agent_type": "react",
+      "gold_answer": "Liver",
+      "predicted_answer": "The organ in the human body that produces bile to help digest fats is the liver. Bile is a fluid produced by the liver that aids in the digestion of lipids in the small intestine. In humans, bile is continuously produced by the liver and stored in the gallbladder.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp103",
+      "agent_type": "react",
+      "gold_answer": "Immanuel Kant",
+      "predicted_answer": "The founder of the philosophical concept of the 'Categorical imperative' is Immanuel Kant. He developed this concept as a central idea in his deontological moral philosophy, as described in his work \"Groundwork of the Metaphysics of Morals\" in 1785.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp104",
+      "agent_type": "react",
+      "gold_answer": "Bong Joon-ho",
+      "predicted_answer": "Bong Joon-ho won the Academy Award for Best Director for the 2019 South Korean film 'Parasite'.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp105",
+      "agent_type": "react",
+      "gold_answer": "Yuri Gagarin",
+      "predicted_answer": "The first human to journey into outer space was Yuri Gagarin. He achieved this milestone by traveling in the Vostok 1 capsule and completing one orbit of Earth on 12 April 1961.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp106",
+      "agent_type": "react",
+      "gold_answer": "Diamond",
+      "predicted_answer": "The hardest naturally occurring substance found on Earth is diamond. This is because diamond has a rating of 10 on the Mohs scale of mineral hardness, which makes it the hardest naturally occurring substance on Earth.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp107",
+      "agent_type": "react",
+      "gold_answer": "Canadian dollar",
+      "predicted_answer": "The country located immediately north of the United States is Canada. The currency of Canada is the Canadian dollar, which is abbreviated with the dollar sign $, or sometimes CA$, Can$ or C$.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp108",
+      "agent_type": "react",
+      "gold_answer": "Leonardo da Vinci",
+      "predicted_answer": "The portrait known as the Mona Lisa was painted by Italian artist Leonardo da Vinci.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1",
+      "agent_type": "reflexion",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "The author of The Hobbit, J. R. R. Tolkien, taught at Oxford University.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2",
+      "agent_type": "reflexion",
+      "gold_answer": "River Thames",
+      "predicted_answer": "Ada Lovelace was born in London, England. London is crossed by the River Thames. Therefore, the river that flows through the city where Ada Lovelace was born is the **River Thames**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3",
+      "agent_type": "reflexion",
+      "gold_answer": "violin",
+      "predicted_answer": "The composer of The Four Seasons, Antonio Vivaldi, was a virtuoso violinist. Therefore, the instrument that Antonio Vivaldi mainly played was the violin.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4",
+      "agent_type": "reflexion",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "The country whose capital is Lima is Peru. Peru borders the Pacific Ocean. Therefore, the Pacific Ocean borders the country whose capital is Lima. \n\nAnswer: Pacific Ocean",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5",
+      "agent_type": "reflexion",
+      "gold_answer": "mathematics",
+      "predicted_answer": "Isaac Newton, who formulated the three laws of motion, studied in addition to physics, the field of mathematics.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6",
+      "agent_type": "reflexion",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "1. Petra is located in Jordan.\n2. Jordan borders the Dead Sea to the west.\n\nTherefore, the sea that borders the country where Petra is located is the Dead Sea. \n\nAnswer: Dead Sea",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7",
+      "agent_type": "reflexion",
+      "gold_answer": "Romance",
+      "predicted_answer": "The primary language of Brazil is Portuguese, which belongs to the Romance language family.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8",
+      "agent_type": "reflexion",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "The highest mountain in the country whose capital is Kathmandu is Mount Everest. Mount Everest is part of the Himalayas mountain range. Therefore, the mountain range that contains the highest mountain in the country with Kathmandu as its capital is the Himalayas.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp9",
+      "agent_type": "reflexion",
+      "gold_answer": "Italy",
+      "predicted_answer": "Napoleon Bonaparte was first exiled to the island of Elba, which belongs to the modern-day country of Italy.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp10",
+      "agent_type": "reflexion",
+      "gold_answer": "84",
+      "predicted_answer": "Marie Curie is the scientist who coined the term radioactivity and discovered two new elements, Polonium and Radium. The element discovered by Marie Curie, who coined the term radioactivity, is Polonium. The atomic number of Polonium is 84. \n\nTherefore, the atomic number of the element discovered by the scientist who coined the term radioactivity is 84.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp11",
+      "agent_type": "reflexion",
+      "gold_answer": "Lima",
+      "predicted_answer": "The source of the Amazon River is located in Peru. The capital of Peru is Lima. \n\nTherefore, the capital of the country where the source of the Amazon River is located is Lima.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp12",
+      "agent_type": "reflexion",
+      "gold_answer": "1853",
+      "predicted_answer": "The painter of The Starry Night, Vincent van Gogh, was born on 30 March 1853. \n\nTherefore, Vincent van Gogh was born in the year 1853.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp13",
+      "agent_type": "reflexion",
+      "gold_answer": "Kingston",
+      "predicted_answer": "The world record holder in the 100 metres sprint, Usain Bolt, represents Jamaica. The capital of Jamaica is Kingston. Therefore, the capital of the country represented by Usain Bolt is Kingston. \n\nSo, the answer is: Kingston.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp14",
+      "agent_type": "reflexion",
+      "gold_answer": "Dutch",
+      "predicted_answer": "The creator of the programming language named after a British comedy troupe is Dutch.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp15",
+      "agent_type": "reflexion",
+      "gold_answer": "Duke University",
+      "predicted_answer": "The current CEO of Apple Inc., Tim Cook, attended Duke University for his Master of Business Administration (MBA) degree.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp16",
+      "agent_type": "reflexion",
+      "gold_answer": "Ayrshire, Scotland",
+      "predicted_answer": "The scientist who discovered penicillin, Alexander Fleming, was born at Lochfield farm near Darvel, in Ayrshire, Scotland.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp17",
+      "agent_type": "reflexion",
+      "gold_answer": "1781",
+      "predicted_answer": "The magnum opus of the philosopher from K\u00f6nigsberg, Immanuel Kant, was published in 1781.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp18",
+      "agent_type": "reflexion",
+      "gold_answer": "Chris Columbus",
+      "predicted_answer": "The film adaptation of the first Harry Potter book, \"Harry Potter and the Philosopher's Stone,\" was directed by Chris Columbus.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp19",
+      "agent_type": "reflexion",
+      "gold_answer": "War of 1812",
+      "predicted_answer": "The author of 'The Star-Spangled Banner', Francis Scott Key, was inspired during the Battle of Baltimore, which was part of the War of 1812.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp20",
+      "agent_type": "reflexion",
+      "gold_answer": "258",
+      "predicted_answer": "The element named after the creator of the periodic table is Mendelevium, which has the atomic number 101. The most stable isotope of Mendelevium is mendelevium-258, which has a half-life of 51.5 days. To determine the atomic mass of Mendelevium-258, we need to look up its atomic mass in a periodic table or scientific source, as it is not explicitly provided in the given context.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp21",
+      "agent_type": "reflexion",
+      "gold_answer": "Africa",
+      "predicted_answer": "The country that is home to Mount Kilimanjaro is located in the continent of Africa.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp22",
+      "agent_type": "reflexion",
+      "gold_answer": "The Louvre",
+      "predicted_answer": "The famous sculpture created by Alexandros of Antioch is the Venus de Milo. This sculpture is housed in The Louvre Museum in Paris, France.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp23",
+      "agent_type": "reflexion",
+      "gold_answer": "53,400",
+      "predicted_answer": "The team managed by Pep Guardiola, Manchester City, plays its home games at the Etihad Stadium. The capacity of the Etihad Stadium is 53,400.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp24",
+      "agent_type": "reflexion",
+      "gold_answer": "Scott McNealy",
+      "predicted_answer": "The company that originally developed the Java programming language was Sun Microsystems. Sun Microsystems was founded by Scott McNealy, Andy Bechtolsheim, Vinod Khosla, and Bill Joy in 1982.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp25",
+      "agent_type": "reflexion",
+      "gold_answer": "Aerospace",
+      "predicted_answer": "1. The company led by Elon Musk that manufactures the Falcon 9 is SpaceX.\n2. SpaceX is an American aerospace manufacturer, space transportation services, and communications corporation.\n3. Therefore, the industry that the company led by Elon Musk, SpaceX, operates in is the aerospace industry.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp26",
+      "agent_type": "reflexion",
+      "gold_answer": "Mosquitoes",
+      "predicted_answer": "Sir Ronald Ross won the Nobel Prize for Physiology or Medicine in 1902 for his work on the transmission of malaria. The context mentions that malaria is transmitted by an infected female Anopheles mosquito. Therefore, the vector that transmits the disease studied by Ronald Ross when he won the Nobel Prize is the female Anopheles mosquito.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp27",
+      "agent_type": "reflexion",
+      "gold_answer": "Zeno of Citium",
+      "predicted_answer": "The founder of the philosophical school that taught in the Stoa Poikile is Zeno of Citium.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp28",
+      "agent_type": "reflexion",
+      "gold_answer": "John Williams",
+      "predicted_answer": "The score for the 1993 film directed by Steven Spielberg about cloned dinosaurs, \"Jurassic Park,\" was composed by John Williams.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp29",
+      "agent_type": "reflexion",
+      "gold_answer": "Meuse",
+      "predicted_answer": "The Battle of Waterloo took place in present-day Belgium. The context mentions that the longest river flowing through Belgium is the Meuse. Therefore, the longest river in the country where the Battle of Waterloo took place is the Meuse.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp30",
+      "agent_type": "reflexion",
+      "gold_answer": "Gravity",
+      "predicted_answer": "The physicist who wrote 'Principia Mathematica' formulated the laws of gravity. This is evident from the context document which mentions that the book established classical mechanics and stated Newton's law of universal gravitation, defining the fundamental force of gravity.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp31",
+      "agent_type": "reflexion",
+      "gold_answer": "Italian",
+      "predicted_answer": "The official language spoken in the city of Rome, where the Colosseum is located, is Italian.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp32",
+      "agent_type": "reflexion",
+      "gold_answer": "Modernism",
+      "predicted_answer": "The author of \"The Metamorphosis,\" Franz Kafka, belonged to the Modernism literary movement.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp33",
+      "agent_type": "reflexion",
+      "gold_answer": "The Packers",
+      "predicted_answer": "The team that won the first Super Bowl, known as Super Bowl I, was the Green Bay Packers. They are commonly known as the Packers.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp34",
+      "agent_type": "reflexion",
+      "gold_answer": "Satya Nadella",
+      "predicted_answer": "Microsoft acquired GitHub in 2018 for $7.5 billion. The CEO of Microsoft Corporation, the company that acquired GitHub, is Satya Nadella.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp35",
+      "agent_type": "reflexion",
+      "gold_answer": "Euro",
+      "predicted_answer": "The headquarters of the European Central Bank (ECB) is located in Frankfurt, Germany. Germany is a country in Central Europe that uses the Euro as its official currency. Therefore, the currency used in the country where the headquarters of the European Central Bank is located is the Euro.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp36",
+      "agent_type": "reflexion",
+      "gold_answer": "Brain",
+      "predicted_answer": "The disease discovered by Alois Alzheimer primarily affects the brain. This neurodegenerative disease, known as Alzheimer's disease, is associated with the formation of plaques and neurofibrillary tangles in the brain, leading to cognitive decline and dementia.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp37",
+      "agent_type": "reflexion",
+      "gold_answer": "Tripitaka",
+      "predicted_answer": "The core text of the religion founded by Siddhartha Gautama, also known as the Buddha, is the Tripitaka or Pali Canon.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp38",
+      "agent_type": "reflexion",
+      "gold_answer": "Leonardo DiCaprio",
+      "predicted_answer": "The lead character in the movie directed by Christopher Nolan about dream infiltration is Dom Cobb, who is portrayed by Leonardo DiCaprio.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp39",
+      "agent_type": "reflexion",
+      "gold_answer": "Roman Republic",
+      "predicted_answer": "Julius Caesar, the leader who was assassinated on the Ides of March, ruled the Roman Republic at the time of his assassination.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp40",
+      "agent_type": "reflexion",
+      "gold_answer": "Yellow dwarf",
+      "predicted_answer": "Nicolaus Copernicus studied a model of the universe that placed the Sun at the center instead of the Earth. The context mentions that the Sun is a G-type main-sequence star, informally referred to as a yellow dwarf. Therefore, the type of star located at the center of the solar system studied by Nicolaus Copernicus is a G-type main-sequence star, specifically a yellow dwarf.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp41",
+      "agent_type": "reflexion",
+      "gold_answer": "Sierra Nevada",
+      "predicted_answer": "The city of Las Vegas is situated within the greater Mojave Desert. The Mojave Desert is bounded by the Sierra Nevada mountain range to the west. Therefore, the mountain range that borders the desert where the city of Las Vegas is located is the Sierra Nevada mountain range. \n\n**Answer: Sierra Nevada mountain range**",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp42",
+      "agent_type": "reflexion",
+      "gold_answer": "Austrian",
+      "predicted_answer": "The composer who wrote the opera \"The Magic Flute\" is Wolfgang Amadeus Mozart, who was Austrian.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp43",
+      "agent_type": "reflexion",
+      "gold_answer": "22",
+      "predicted_answer": "Rafael Nadal, the Spanish tennis player known as the 'King of Clay', has won a total of 22 Grand Slam men's singles titles over the course of his career.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp44",
+      "agent_type": "reflexion",
+      "gold_answer": "Linus Torvalds",
+      "predicted_answer": "The operating system kernel that Android is based on was designed by Linus Torvalds.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp45",
+      "agent_type": "reflexion",
+      "gold_answer": "Jeff Bezos",
+      "predicted_answer": "The e-commerce company headquartered in Seattle that started as an online bookstore was founded by Jeff Bezos.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp46",
+      "agent_type": "reflexion",
+      "gold_answer": "Down syndrome",
+      "predicted_answer": "The common name for the condition caused by an extra copy of chromosome 21 is Down syndrome.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp47",
+      "agent_type": "reflexion",
+      "gold_answer": "Inaction or effortless action",
+      "predicted_answer": "The English translation of the core concept 'Wu wei' in the religion founded by Laozi is \"effortless action.\" This concept emphasizes non-action or non-doing in a way that is completely natural and uncontrived, as explained in the Tao Te Ching.",
+      "is_correct": true,
+      "attempts": 2,
+      "failure_mode": "none",
+      "reflection_count": 1
+    },
+    {
+      "qid": "hp48",
+      "agent_type": "reflexion",
+      "gold_answer": "George Orwell",
+      "predicted_answer": "The dystopian novel '1984' was written by George Orwell, whose real name was Eric Arthur Blair.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp49",
+      "agent_type": "reflexion",
+      "gold_answer": "Tudor period",
+      "predicted_answer": "Henry VIII, the King of England known for having six wives, belonged to the Tudor period in English history.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp50",
+      "agent_type": "reflexion",
+      "gold_answer": "H2O",
+      "predicted_answer": "The compound essential to life that expands when it freezes is water. Its chemical formula is H2O, meaning each water molecule contains one oxygen atom and two hydrogen atoms connected by covalent bonds.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp51",
+      "agent_type": "reflexion",
+      "gold_answer": "Indian Ocean",
+      "predicted_answer": "The island country of Madagascar is located in the Indian Ocean. This information is provided in the context document which states that Madagascar is completely surrounded by the Indian Ocean.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp52",
+      "agent_type": "reflexion",
+      "gold_answer": "Leonardo da Vinci",
+      "predicted_answer": "The Last Supper housed in the convent of Santa Maria delle Grazie was painted by Leonardo da Vinci.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp53",
+      "agent_type": "reflexion",
+      "gold_answer": "Six",
+      "predicted_answer": "Wayne Gretzky spent most of his career in the National Hockey League (NHL). In the NHL, during regular play, each team has six players on the ice at a time: three forwards, two defensemen, and one goaltender. Therefore, there are 6 players on the ice for one team during regular play in the NHL.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp54",
+      "agent_type": "reflexion",
+      "gold_answer": "Swift",
+      "predicted_answer": "The programming language developed by Apple in 2014 is called Swift.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp55",
+      "agent_type": "reflexion",
+      "gold_answer": "Warren Buffett",
+      "predicted_answer": "The context does not provide information about the founder of Berkshire Hathaway.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp56",
+      "agent_type": "reflexion",
+      "gold_answer": "Pancreas",
+      "predicted_answer": "The hormone discovered by Frederick Banting that regulates blood sugar is insulin. Insulin is produced by the beta cells of the pancreatic islets.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp57",
+      "agent_type": "reflexion",
+      "gold_answer": "Plato",
+      "predicted_answer": "The Socratic dialogue 'The Republic', concerning justice, was written by Plato.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp58",
+      "agent_type": "reflexion",
+      "gold_answer": "Robert Zemeckis",
+      "predicted_answer": "The 1994 film starring Tom Hanks as a slow-witted man from Alabama was directed by Robert Zemeckis.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp59",
+      "agent_type": "reflexion",
+      "gold_answer": "Iraq",
+      "predicted_answer": "Alexander the Great died in the city of Babylon. The ruins of Babylon are located in present-day Hillah, Babil Governorate, Iraq. Therefore, the modern-day country where the ancient city of Babylon is located, and where Alexander the Great died, is Iraq.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp60",
+      "agent_type": "reflexion",
+      "gold_answer": "Mars",
+      "predicted_answer": "The planet known as the Red Planet and has a moon named Phobos is Mars. \n\nReasoning:\n1. Mars is referred to as the 'Red Planet' due to the effect of the iron oxide prevalent on its surface.\n2. Phobos is one of the two natural satellites of Mars.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp61",
+      "agent_type": "reflexion",
+      "gold_answer": "Canberra",
+      "predicted_answer": "The Great Barrier Reef is located off the coast of Queensland, Australia. The capital city of Australia is Canberra. Therefore, the capital of the country where the Great Barrier Reef is located is Canberra.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp62",
+      "agent_type": "reflexion",
+      "gold_answer": "Pablo Picasso",
+      "predicted_answer": "The Spanish artist who created the painting 'Guernica' in response to the bombing of the Basque town of Guernica during the Spanish Civil War is Pablo Picasso. The painting is considered one of his best-known works and is regarded as the most moving and powerful anti-war painting in history.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp63",
+      "agent_type": "reflexion",
+      "gold_answer": "American",
+      "predicted_answer": "The golfer who won the Masters Tournament in 1997 is Tiger Woods, who is of American nationality.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp64",
+      "agent_type": "reflexion",
+      "gold_answer": "Tim Berners-Lee",
+      "predicted_answer": "Tim Berners-Lee invented the World Wide Web while working at CERN.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp65",
+      "agent_type": "reflexion",
+      "gold_answer": "Computers and technology",
+      "predicted_answer": "The primary product of the American company originally incorporated as 'Computing-Tabulating-Recording Company' was record-keeping and measuring systems. Over time, the company transitioned and became known for its computers and enterprise technology under the name International Business Machines (IBM).",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp66",
+      "agent_type": "reflexion",
+      "gold_answer": "Multiple sclerosis",
+      "predicted_answer": "The medical term for the disease characterized by the demyelination of the central nervous system is \"multiple sclerosis\" (MS). This condition involves the damage to the insulating covers of nerve cells in the brain and spinal cord, leading to disruptions in signal transmission within the nervous system.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp67",
+      "agent_type": "reflexion",
+      "gold_answer": "Albert Camus",
+      "predicted_answer": "The author of the existentialist philosophical essay 'The Myth of Sisyphus' is Albert Camus.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp68",
+      "agent_type": "reflexion",
+      "gold_answer": "Westeros",
+      "predicted_answer": "The fictional continent where the 'A Song of Ice and Fire' series predominantly takes place is called Westeros.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp69",
+      "agent_type": "reflexion",
+      "gold_answer": "Andrew Johnson",
+      "predicted_answer": "Based on the provided context, the first President of the United States to be impeached was Andrew Johnson. He was impeached by the House of Representatives in 1868, making him the first president to undergo the impeachment process.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp70",
+      "agent_type": "reflexion",
+      "gold_answer": "Uncertainty principle",
+      "predicted_answer": "Werner Heisenberg formulated the Uncertainty Principle in 1927 in the field of quantum mechanics.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp71",
+      "agent_type": "reflexion",
+      "gold_answer": "The Andes",
+      "predicted_answer": "The Andes mountain range spans the country whose capital is Santiago. This mountain range forms the eastern border of Chile, which is where Santiago, the capital city, is located.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp72",
+      "agent_type": "reflexion",
+      "gold_answer": "Pyotr Ilyich Tchaikovsky",
+      "predicted_answer": "The ballet 'The Nutcracker' was composed by Pyotr Ilyich Tchaikovsky.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp73",
+      "agent_type": "reflexion",
+      "gold_answer": "Three",
+      "predicted_answer": "Pel\u00e9, the Brazilian football legend, won the FIFA World Cup three times. He achieved this feat in the years 1958, 1962, and 1970, making him the only player to have won the World Cup three times.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp74",
+      "agent_type": "reflexion",
+      "gold_answer": "Meta (Facebook)",
+      "predicted_answer": "The virtual reality startup Oculus VR was acquired by Facebook in 2014.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp75",
+      "agent_type": "reflexion",
+      "gold_answer": "Margaret Thatcher",
+      "predicted_answer": "The female Prime Minister of the United Kingdom known as the 'Iron Lady' was Margaret Thatcher.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp76",
+      "agent_type": "reflexion",
+      "gold_answer": "Nucleus",
+      "predicted_answer": "Rosalind Franklin's work was central to the understanding of the molecular structures of DNA. DNA, which contains the genetic material, is primarily located in the cell nucleus where it forms chromosomes. Therefore, the genetic material discovered by Rosalind Franklin is located in the cell nucleus.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp77",
+      "agent_type": "reflexion",
+      "gold_answer": "Sahara",
+      "predicted_answer": "The largest desert in the continent where the Nile river flows is the Sahara Desert.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp78",
+      "agent_type": "reflexion",
+      "gold_answer": "Michelangelo",
+      "predicted_answer": "The marble statue of David housed in the Galleria dell'Accademia was sculpted by the Italian artist Michelangelo.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp79",
+      "agent_type": "reflexion",
+      "gold_answer": "United States",
+      "predicted_answer": "The United States won the FIFA Women's World Cup in 2019. This information is provided in the context where it states that the United States women's national soccer team won the 2019 tournament in France, making them the most successful team in women's soccer history with four World Cup titles.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp80",
+      "agent_type": "reflexion",
+      "gold_answer": "Android (or ChromeOS)",
+      "predicted_answer": "The operating system developed by the company founded by Larry Page and Sergey Brin is Android.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp81",
+      "agent_type": "reflexion",
+      "gold_answer": "Martin Eberhard",
+      "predicted_answer": "The CEO of Tesla before Elon Musk was Martin Eberhard. He served as the original CEO of Tesla when it was incorporated in July 2003 by Martin Eberhard and Marc Tarpenning as Tesla Motors. However, in 2008, Eberhard was ousted from the company and Elon Musk took over as the chief executive officer (CEO) of Tesla.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp82",
+      "agent_type": "reflexion",
+      "gold_answer": "Cholera",
+      "predicted_answer": "John Snow studied cholera to establish the foundations of modern epidemiology.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp83",
+      "agent_type": "reflexion",
+      "gold_answer": "Aristotle",
+      "predicted_answer": "The ancient philosopher who tutored the military leader who conquered the Persian Empire was Aristotle. He tutored Alexander the Great, who went on to create one of the largest empires in history by conquering the entire Persian Empire.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp84",
+      "agent_type": "reflexion",
+      "gold_answer": "Keanu Reeves",
+      "predicted_answer": "The protagonist in the 1999 sci-fi action film 'The Matrix' was portrayed by Keanu Reeves.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp85",
+      "agent_type": "reflexion",
+      "gold_answer": "Magna Carta",
+      "predicted_answer": "The famous document signed by King John of England in 1215 was the Magna Carta. It is a royal charter of rights agreed to by King John at Runnymede on 15 June 1215, drafted to make peace between the king and a group of rebel barons.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp86",
+      "agent_type": "reflexion",
+      "gold_answer": "Lepton",
+      "predicted_answer": "The electron is classified as a lepton, which is an elementary half-integer spin particle that does not undergo strong interactions. Specifically, the electron belongs to the class of charged leptons, also known as the electron-like leptons.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp87",
+      "agent_type": "reflexion",
+      "gold_answer": "Ottawa",
+      "predicted_answer": "The country that features a maple leaf on its flag is Canada. The capital of Canada is Ottawa. \n\nTherefore, the capital of the country that features a maple leaf on its flag is Ottawa.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp88",
+      "agent_type": "reflexion",
+      "gold_answer": "Salvador Dal\u00ed",
+      "predicted_answer": "The surrealist piece featuring melting clocks titled 'The Persistence of Memory' was painted by artist Salvador Dal\u00ed.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp89",
+      "agent_type": "reflexion",
+      "gold_answer": "Beijing",
+      "predicted_answer": "The city that hosted the Summer Olympic Games in 2008 was Beijing, the capital city of China. This information is provided in the context document stating that Beijing hosted the 2008 Summer Olympics.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp90",
+      "agent_type": "reflexion",
+      "gold_answer": "JavaScript",
+      "predicted_answer": "The primary scripting language used to create interactive effects within web browsers is JavaScript. It is the main language used for client-side scripting to develop interactive web effects, as mentioned in the provided context.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp91",
+      "agent_type": "reflexion",
+      "gold_answer": "American Express",
+      "predicted_answer": "The American multinational finance corporation that issues the 'Centurion Card' is American Express. The Centurion Card, also known as the Black Card, is an exclusive charge card issued by American Express and is available by invitation only to ultra-high-net-worth individuals.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp92",
+      "agent_type": "reflexion",
+      "gold_answer": "Mumps virus",
+      "predicted_answer": "The infectious disease characterized by swollen salivary glands known as mumps is caused by the mumps virus (MuV), which is a single-stranded, negative-sense RNA virus in the family Paramyxoviridae. Humans are the only known natural host for this highly contagious virus.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp93",
+      "agent_type": "reflexion",
+      "gold_answer": "Muhammad (or God/Allah)",
+      "predicted_answer": "The primary author of the text that establishes the foundational beliefs of Islam is believed to be God by Muslims. The Quran is considered to be a revelation from God and is the central religious text of Islam. It is believed to have been orally revealed by God to the final prophet, Muhammad.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp94",
+      "agent_type": "reflexion",
+      "gold_answer": "William Shakespeare",
+      "predicted_answer": "The play featuring the characters Montague and Capulet was written by William Shakespeare.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp95",
+      "agent_type": "reflexion",
+      "gold_answer": "Fourth Crusade",
+      "predicted_answer": "The war that featured the siege of a city that was the capital of the Byzantine Empire was the Fourth Crusade. During this war, in April 1204, Constantinople, which was the capital of the Byzantine Empire, was besieged and sacked by crusader forces.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp96",
+      "agent_type": "reflexion",
+      "gold_answer": "N",
+      "predicted_answer": "The element that makes up most of the Earth's atmosphere is nitrogen. The chemical symbol for nitrogen is N.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp97",
+      "agent_type": "reflexion",
+      "gold_answer": "North America",
+      "predicted_answer": "The country with the longest coastline in the world is Canada, with a coastline of 202,080 kilometers. Canada is located in North America. Therefore, the country with the longest coastline is located on the continent of North America.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp98",
+      "agent_type": "reflexion",
+      "gold_answer": "Futurism",
+      "predicted_answer": "Filippo Tommaso Marinetti founded the Futurist movement in 1909.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp99",
+      "agent_type": "reflexion",
+      "gold_answer": "Swimming",
+      "predicted_answer": "Michael Phelps won 23 Olympic gold medals in swimming.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp100",
+      "agent_type": "reflexion",
+      "gold_answer": "Linus Torvalds",
+      "predicted_answer": "The creator of the popular operating system known as Linux is Linus Benedict Torvalds.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp101",
+      "agent_type": "reflexion",
+      "gold_answer": "Washington, D.C.",
+      "predicted_answer": "The international financial institution created at the Bretton Woods conference is the World Bank. Its headquarters location is in Washington, D.C., United States on H Street Northwest, where it houses the leadership of both the World Bank and the International Monetary Fund.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp102",
+      "agent_type": "reflexion",
+      "gold_answer": "Liver",
+      "predicted_answer": "The organ of the human body that produces bile to help digest fats is the liver. In humans, bile is produced continuously by the liver and stored in the gallbladder before being released into the small intestine to aid in the digestion of lipids.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp103",
+      "agent_type": "reflexion",
+      "gold_answer": "Immanuel Kant",
+      "predicted_answer": "The founder of the philosophical concept of the 'Categorical imperative' is Immanuel Kant.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp104",
+      "agent_type": "reflexion",
+      "gold_answer": "Bong Joon-ho",
+      "predicted_answer": "The Academy Award for Best Director for the 2019 South Korean film 'Parasite' was won by Bong Joon-ho. This information is provided in the context where it states that at the 92nd Academy Awards ceremony, Bong Joon-ho won Best Director for his work on 'Parasite'.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp105",
+      "agent_type": "reflexion",
+      "gold_answer": "Yuri Gagarin",
+      "predicted_answer": "The first human to journey into outer space was Yuri Gagarin. He achieved this milestone by traveling in the Vostok 1 capsule and completing one orbit of Earth on 12 April 1961.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp106",
+      "agent_type": "reflexion",
+      "gold_answer": "Diamond",
+      "predicted_answer": "The hardest naturally occurring substance found on Earth is diamond. This is because diamond has a rating of 10 on the Mohs scale of mineral hardness, which makes it the hardest naturally occurring substance on Earth.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp107",
+      "agent_type": "reflexion",
+      "gold_answer": "Canadian dollar",
+      "predicted_answer": "The currency of the country located immediately north of the United States is the Canadian dollar (CAD).",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp108",
+      "agent_type": "reflexion",
+      "gold_answer": "Leonardo da Vinci",
+      "predicted_answer": "The portrait known as the Mona Lisa was painted by Italian artist Leonardo da Vinci.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    }
+  ],
+  "extensions": [
+    "structured_evaluator",
+    "reflection_memory",
+    "benchmark_report_json",
+    "mock_mode_for_autograding"
+  ],
+  "discussion": "Reflexion helps when the first attempt stops after the first hop or drifts to a wrong second-hop entity. The tradeoff is higher attempts, token cost, and latency. In a real report, students should explain when the reflection memory was useful, which failure modes remained, and whether evaluator quality limited gains."
+}
