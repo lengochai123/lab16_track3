@@ -14,12 +14,15 @@ class QAExample(BaseModel):
     context: list[ContextChunk]
 
 class JudgeResult(BaseModel):
-    # TODO: Học viên định nghĩa các trường cần thiết cho kết quả đánh giá (score, reason, ...)
-    pass
+    """Kết quả đánh giá từ Evaluator"""
+    score: Literal[0, 1]  # 0: sai, 1: đúng
+    reason: str  # Giải thích tại sao đúng/sai
 
 class ReflectionEntry(BaseModel):
-    # TODO: Học viên định nghĩa các trường cần thiết cho một mục reflection (attempt_id, lesson, strategy, ...)
-    pass
+    """Một mục reflection từ Reflector"""
+    attempt_id: int  # ID của lần attempt
+    lesson: str  # Bài học rút ra từ lỗi
+    strategy: str  # Chiến thuật mới để cố gắng
 
 class AttemptTrace(BaseModel):
     attempt_id: int

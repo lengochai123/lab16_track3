@@ -1,0 +1,1130 @@
+[
+    {
+    "qid": "hp1",
+    "difficulty": "easy",
+    "question": "Which university did the author of The Hobbit teach at?",
+    "gold_answer": "Oxford University",
+    "context": [
+      {
+        "title": "J. R. R. Tolkien",
+        "text": "J. R. R. Tolkien wrote The Hobbit and was a professor at Oxford University."
+      },
+      {
+        "title": "Oxford University",
+        "text": "Oxford University is a collegiate research university in Oxford, England."
+      }
+    ]
+  },
+  {
+    "qid": "hp2",
+    "difficulty": "medium",
+    "question": "What river flows through the city where Ada Lovelace was born?",
+    "gold_answer": "River Thames",
+    "context": [
+      {
+        "title": "Ada Lovelace",
+        "text": "Ada Lovelace was born in London, England."
+      },
+      {
+        "title": "London",
+        "text": "London is crossed by the River Thames."
+      }
+    ]
+  },
+  {
+    "qid": "hp3",
+    "difficulty": "easy",
+    "question": "What instrument did the composer of The Four Seasons mainly play?",
+    "gold_answer": "violin",
+    "context": [
+      {
+        "title": "The Four Seasons",
+        "text": "The Four Seasons is a group of violin concertos by Antonio Vivaldi."
+      },
+      {
+        "title": "Antonio Vivaldi",
+        "text": "Antonio Vivaldi was an Italian Baroque composer and virtuoso violinist."
+      }
+    ]
+  },
+  {
+    "qid": "hp4",
+    "difficulty": "medium",
+    "question": "Which ocean borders the country whose capital is Lima?",
+    "gold_answer": "Pacific Ocean",
+    "context": [
+      {
+        "title": "Lima",
+        "text": "Lima is the capital city of Peru."
+      },
+      {
+        "title": "Peru",
+        "text": "Peru borders the Pacific Ocean."
+      }
+    ]
+  },
+  {
+    "qid": "hp5",
+    "difficulty": "easy",
+    "question": "What field did the scientist who proposed the three laws of motion study in addition to physics?",
+    "gold_answer": "mathematics",
+    "context": [
+      {
+        "title": "Isaac Newton",
+        "text": "Isaac Newton formulated the laws of motion and was a physicist and mathematician."
+      },
+      {
+        "title": "Laws of motion",
+        "text": "The three laws of motion are attributed to Isaac Newton."
+      }
+    ]
+  },
+  {
+    "qid": "hp6",
+    "difficulty": "hard",
+    "question": "What sea borders the country where Petra is located?",
+    "gold_answer": "Dead Sea",
+    "context": [
+      {
+        "title": "Petra",
+        "text": "Petra is a historical city in Jordan."
+      },
+      {
+        "title": "Jordan",
+        "text": "Jordan borders the Dead Sea to the west."
+      }
+    ]
+  },
+  {
+    "qid": "hp7",
+    "difficulty": "medium",
+    "question": "Which language family does the primary language of Brazil belong to?",
+    "gold_answer": "Romance",
+    "context": [
+      {
+        "title": "Brazil",
+        "text": "The official language of Brazil is Portuguese."
+      },
+      {
+        "title": "Portuguese language",
+        "text": "Portuguese is a Romance language."
+      }
+    ]
+  },
+  {
+    "qid": "hp8",
+    "difficulty": "hard",
+    "question": "Which mountain range contains the highest mountain in the country whose capital is Kathmandu?",
+    "gold_answer": "Himalayas",
+    "context": [
+      {
+        "title": "Kathmandu",
+        "text": "Kathmandu is the capital city of Nepal."
+      },
+      {
+        "title": "Nepal",
+        "text": "Mount Everest, the highest mountain in Nepal, is part of the Himalayas."
+      }
+    ]
+  },
+  {
+    "qid": "hp9",
+    "difficulty": "easy",
+    "question": "Which country claims the island where Napoleon Bonaparte was first exiled?",
+    "gold_answer": "Italy",
+    "context": [
+      {"title": "Napoleon", "text": "Napoleon Bonaparte was a French military and political leader. After his forced abdication in 1814, he was exiled to the island of Elba, where he stayed for about 300 days before escaping."},
+      {"title": "Elba", "text": "Elba is a Mediterranean island in Tuscany. It is located 10 kilometres from the coastal town of Piombino and belongs to the modern-day country of Italy."}
+    ]
+  },
+  {
+    "qid": "hp10",
+    "difficulty": "medium",
+    "question": "What is the atomic number of the element discovered by the scientist who coined the term radioactivity?",
+    "gold_answer": "84",
+    "context": [
+      {"title": "Marie Curie", "text": "Marie Skłodowska Curie was a physicist and chemist who conducted pioneering research on radioactivity, a term she coined. She discovered two new elements, Polonium and Radium."},
+      {"title": "Polonium", "text": "Polonium is a highly radioactive chemical element with the symbol Po and atomic number 84. It was discovered in 1898 by Marie and Pierre Curie."}
+    ]
+  },
+  {
+    "qid": "hp11",
+    "difficulty": "hard",
+    "question": "What is the capital of the country where the source of the Amazon River is located?",
+    "gold_answer": "Lima",
+    "context": [
+      {"title": "Amazon River", "text": "The Amazon River in South America is the largest river by discharge volume of water in the world. The historically accepted ultimate source of the Amazon is the Apurímac River drainage system in Peru."},
+      {"title": "Peru", "text": "Peru is a country in western South America. Its capital and largest city is Lima. It is bordered in the north by Ecuador and Colombia."}
+    ]
+  },
+  {
+    "qid": "hp12",
+    "difficulty": "easy",
+    "question": "In what year was the painter of The Starry Night born?",
+    "gold_answer": "1853",
+    "context": [
+      {"title": "The Starry Night", "text": "The Starry Night is an oil-on-canvas painting by the Dutch Post-Impressionist painter Vincent van Gogh. Painted in June 1889, it depicts the view from the east-facing window of his asylum room."},
+      {"title": "Vincent van Gogh", "text": "Vincent Willem van Gogh was born on 30 March 1853. He was a Dutch Post-Impressionist painter who posthumously became one of the most famous and influential figures in Western art history."}
+    ]
+  },
+  {
+    "qid": "hp13",
+    "difficulty": "medium",
+    "question": "What is the capital of the country represented by the world record holder in the 100 metres sprint?",
+    "gold_answer": "Kingston",
+    "context": [
+      {"title": "Usain Bolt", "text": "Usain St Leo Bolt is a retired sprinter, widely considered to be the greatest sprinter of all time. He represents Jamaica and is the world record holder in the 100 metres, 200 metres, and 4 × 100 metres relay."},
+      {"title": "Jamaica", "text": "Jamaica is an island country situated in the Caribbean Sea. Kingston is the capital and largest city of Jamaica, located on the southeastern coast of the island."}
+    ]
+  },
+  {
+    "qid": "hp14",
+    "difficulty": "hard",
+    "question": "What nationality is the creator of the programming language named after a British comedy troupe?",
+    "gold_answer": "Dutch",
+    "context": [
+      {"title": "Python (programming language)", "text": "Python is a high-level, general-purpose programming language. Its design philosophy emphasizes code readability. It was created by Guido van Rossum and released in 1991. The name comes from Monty Python's Flying Circus."},
+      {"title": "Guido van Rossum", "text": "Guido van Rossum is a Dutch programmer best known as the creator of the Python programming language, for which he was the benevolent dictator for life until he stepped down in July 2018."}
+    ]
+  },
+  {
+    "qid": "hp15",
+    "difficulty": "easy",
+    "question": "Which university did the current CEO of Apple Inc. attend for his MBA?",
+    "gold_answer": "Duke University",
+    "context": [
+      {"title": "Apple Inc.", "text": "Apple Inc. is an American multinational technology company headquartered in Cupertino, California. Tim Cook is the current chief executive officer of Apple, having succeeded Steve Jobs in 2011."},
+      {"title": "Tim Cook", "text": "Timothy Donald Cook is an American business executive. He earned a Bachelor of Science in industrial engineering from Auburn University in 1982, and his Master of Business Administration (MBA) from Duke University in 1988."}
+    ]
+  },
+  {
+    "qid": "hp16",
+    "difficulty": "medium",
+    "question": "Where was the scientist who discovered penicillin born?",
+    "gold_answer": "Ayrshire, Scotland",
+    "context": [
+      {"title": "Penicillin", "text": "Penicillins are a group of antibacterial drugs that attack a wide range of bacteria. The discovery of penicillin is attributed to Scottish scientist Alexander Fleming in 1928, for which he shared the Nobel Prize."},
+      {"title": "Alexander Fleming", "text": "Sir Alexander Fleming was a Scottish physician and microbiologist. He was born on 6 August 1881 at Lochfield farm near Darvel, in Ayrshire, Scotland."}
+    ]
+  },
+  {
+    "qid": "hp17",
+    "difficulty": "hard",
+    "question": "In what year was the magnum opus of the philosopher from Königsberg published?",
+    "gold_answer": "1781",
+    "context": [
+      {"title": "Immanuel Kant", "text": "Immanuel Kant was a German philosopher and one of the central Enlightenment thinkers. Born in Königsberg, Kant's comprehensive and systematic works in epistemology, metaphysics, ethics, and aesthetics have made him one of the most influential figures in modern Western philosophy."},
+      {"title": "Critique of Pure Reason", "text": "The Critique of Pure Reason, published in 1781, is a book by the German philosopher Immanuel Kant. It is considered his magnum opus and one of the most influential works in the history of philosophy."}
+    ]
+  },
+  {
+    "qid": "hp18",
+    "difficulty": "easy",
+    "question": "Who directed the film adaptation of the first Harry Potter book?",
+    "gold_answer": "Chris Columbus",
+    "context": [
+      {"title": "Harry Potter and the Philosopher's Stone", "text": "Harry Potter and the Philosopher's Stone is a fantasy novel written by British author J. K. Rowling. It is the first novel in the Harry Potter series."},
+      {"title": "Harry Potter and the Sorcerer's Stone (film)", "text": "Harry Potter and the Sorcerer's Stone is a 2001 fantasy film directed by Chris Columbus and distributed by Warner Bros. Pictures, based on J. K. Rowling's 1997 novel of the same name."}
+    ]
+  },
+  {
+    "qid": "hp19",
+    "difficulty": "medium",
+    "question": "Which war featured the battle where the author of 'The Star-Spangled Banner' was inspired?",
+    "gold_answer": "War of 1812",
+    "context": [
+      {"title": "Francis Scott Key", "text": "Francis Scott Key was an American lawyer, author, and amateur poet from Frederick, Maryland, who is best known for writing the lyrics for the American national anthem 'The Star-Spangled Banner' after witnessing the Bombardment of Fort McHenry."},
+      {"title": "Bombardment of Fort McHenry", "text": "The Battle of Baltimore was a sea/land battle fought between British invaders and American defenders in the War of 1812. The successful defense of Fort McHenry inspired Francis Scott Key."}
+    ]
+  },
+  {
+    "qid": "hp20",
+    "difficulty": "hard",
+    "question": "What is the atomic mass of the element named after the creator of the periodic table?",
+    "gold_answer": "258",
+    "context": [
+      {"title": "Dmitri Mendeleev", "text": "Dmitri Ivanovich Mendeleev was a Russian chemist and inventor. He is best known for formulating the Periodic Law and creating a farsighted version of the periodic table of elements. Element 101, Mendelevium, is named after him."},
+      {"title": "Mendelevium", "text": "Mendelevium is a synthetic chemical element with the symbol Md and atomic number 101. Its most stable known isotope, mendelevium-258, has a half-life of 51.5 days."}
+    ]
+  },
+  {
+    "qid": "hp21",
+    "difficulty": "easy",
+    "question": "What continent is the country home to Mount Kilimanjaro located in?",
+    "gold_answer": "Africa",
+    "context": [
+      {"title": "Mount Kilimanjaro", "text": "Mount Kilimanjaro is a dormant volcano in Tanzania. It has three volcanic cones: Kibo, Mawenzi, and Shira. It is the highest mountain in Africa and the highest single free-standing mountain above sea level in the world."},
+      {"title": "Tanzania", "text": "Tanzania, officially the United Republic of Tanzania, is a country in East Africa within the African Great Lakes region. It is situated on the continent of Africa."}
+    ]
+  },
+  {
+    "qid": "hp22",
+    "difficulty": "medium",
+    "question": "Which museum houses the famous sculpture created by Alexandros of Antioch?",
+    "gold_answer": "The Louvre",
+    "context": [
+      {"title": "Venus de Milo", "text": "The Venus de Milo is an ancient Greek sculpture that was created during the Hellenistic period. It is generally believed to have been sculpted by Alexandros of Antioch. It depicts Aphrodite, the Greek goddess of love."},
+      {"title": "The Louvre", "text": "The Louvre, or the Louvre Museum, is the world's most-visited museum, and a historic landmark in Paris, France. It is the home of some of the best-known works of art, including the Mona Lisa and the Venus de Milo."}
+    ]
+  },
+  {
+    "qid": "hp23",
+    "difficulty": "hard",
+    "question": "What is the capacity of the stadium where the team managed by Pep Guardiola plays its home games?",
+    "gold_answer": "53,400",
+    "context": [
+      {"title": "Pep Guardiola", "text": "Josep Guardiola Sala is a Spanish professional football manager and former player who is currently managing Premier League club Manchester City. He is considered one of the greatest managers of all time."},
+      {"title": "City of Manchester Stadium", "text": "The City of Manchester Stadium, currently known as the Etihad Stadium for sponsorship reasons, is the home of Premier League club Manchester City, with a domestic football capacity of 53,400."}
+    ]
+  },
+  {
+    "qid": "hp24",
+    "difficulty": "easy",
+    "question": "Who founded the company that originally developed the Java programming language?",
+    "gold_answer": "Scott McNealy",
+    "context": [
+      {"title": "Java (programming language)", "text": "Java is a high-level, class-based, object-oriented programming language. It was originally developed by James Gosling at Sun Microsystems and released in 1995 as a core component of Sun Microsystems' Java platform."},
+      {"title": "Sun Microsystems", "text": "Sun Microsystems, Inc. was an American technology company that sold computers, computer components, software, and information technology services. It was founded in 1982 by Scott McNealy, Andy Bechtolsheim, Vinod Khosla, and Bill Joy."}
+    ]
+  },
+  {
+    "qid": "hp25",
+    "difficulty": "medium",
+    "question": "What industry is the company led by Elon Musk that manufactures the Falcon 9 in?",
+    "gold_answer": "Aerospace",
+    "context": [
+      {"title": "SpaceX", "text": "Space Exploration Technologies Corp., doing business as SpaceX, is an American aerospace manufacturer, space transportation services and communications corporation headquartered in Hawthorne, California. It was founded in 2002 by Elon Musk."},
+      {"title": "Falcon 9", "text": "Falcon 9 is a partially reusable two-stage-to-orbit medium-lift launch vehicle designed and manufactured by SpaceX in the United States. It is powered by Merlin engines."}
+    ]
+  },
+  {
+    "qid": "hp26",
+    "difficulty": "hard",
+    "question": "What vector transmits the disease studied by Ronald Ross when he won the Nobel Prize?",
+    "gold_answer": "Mosquitoes",
+    "context": [
+      {"title": "Ronald Ross", "text": "Sir Ronald Ross was a British medical doctor who received the Nobel Prize for Physiology or Medicine in 1902 for his work on the transmission of malaria, discovering how the disease is transmitted."},
+      {"title": "Malaria", "text": "Malaria is a mosquito-borne infectious disease that affects humans and other animals. It is caused by single-celled microorganisms of the Plasmodium group. The disease is most commonly transmitted by an infected female Anopheles mosquito."}
+    ]
+  },
+  {
+    "qid": "hp27",
+    "difficulty": "easy",
+    "question": "Who is the founder of the philosophical school that taught in the Stoa Poikile?",
+    "gold_answer": "Zeno of Citium",
+    "context": [
+      {"title": "Stoicism", "text": "Stoicism is a school of Hellenistic philosophy founded by Zeno of Citium in Athens in the early 3rd century BC. The name derives from the Stoa Poikile, a painted colonnade in Athens where Zeno taught."},
+      {"title": "Zeno of Citium", "text": "Zeno of Citium was a Hellenistic philosopher of Phoenician origin from Citium, Cyprus. He was the founder of the Stoic school of philosophy, which he taught in Athens from about 300 BC."}
+    ]
+  },
+  {
+    "qid": "hp28",
+    "difficulty": "medium",
+    "question": "Who composed the score for the 1993 film directed by Steven Spielberg about cloned dinosaurs?",
+    "gold_answer": "John Williams",
+    "context": [
+      {"title": "Jurassic Park (film)", "text": "Jurassic Park is a 1993 American science fiction action film directed by Steven Spielberg and produced by Kathleen Kennedy and Gerald R. Molen. The film involves a theme park of cloned dinosaurs."},
+      {"title": "John Williams", "text": "John Towner Williams is an American composer, conductor, and pianist. He has composed some of the most popular, recognizable, and critically acclaimed film scores in cinematic history, including Jaws, Star Wars, and Jurassic Park."}
+    ]
+  },
+  {
+    "qid": "hp29",
+    "difficulty": "hard",
+    "question": "What is the longest river in the country where the Battle of Waterloo took place?",
+    "gold_answer": "Meuse",
+    "context": [
+      {"title": "Battle of Waterloo", "text": "The Battle of Waterloo was fought on Sunday, 18 June 1815, near Waterloo in present-day Belgium, then part of the United Kingdom of the Netherlands. A French army under the command of Napoleon Bonaparte was defeated."},
+      {"title": "Geography of Belgium", "text": "Belgium is a country in Western Europe. The country has a dense river network. The longest river flowing through Belgium is the Meuse, which also passes through France and the Netherlands."}
+    ]
+  },
+  {
+    "qid": "hp30",
+    "difficulty": "easy",
+    "question": "What force did the physicist who wrote 'Principia Mathematica' formulate the laws of?",
+    "gold_answer": "Gravity",
+    "context": [
+      {"title": "Isaac Newton", "text": "Sir Isaac Newton was an English mathematician, physicist, astronomer, alchemist, and author. His book Philosophiæ Naturalis Principia Mathematica, first published in 1687, established classical mechanics."},
+      {"title": "Philosophiæ Naturalis Principia Mathematica", "text": "The Principia states Newton's laws of motion, forming the foundation of classical mechanics. It also states Newton's law of universal gravitation, defining the fundamental force of gravity."}
+    ]
+  },
+  {
+    "qid": "hp31",
+    "difficulty": "medium",
+    "question": "What language is the official language of the city where the Colosseum is located?",
+    "gold_answer": "Italian",
+    "context": [
+      {"title": "Colosseum", "text": "The Colosseum is an oval amphitheatre in the centre of the city of Rome, Italy. Built of travertine limestone, tuff, and brick-faced concrete, it was the largest amphitheatre ever built at the time."},
+      {"title": "Rome", "text": "Rome is the capital city and a special comune of Italy. As the capital of Italy, the official language spoken in Rome is Italian, though Romanesco is a widely spoken regional dialect."}
+    ]
+  },
+  {
+    "qid": "hp32",
+    "difficulty": "hard",
+    "question": "Which literary movement did the author of 'The Metamorphosis' belong to?",
+    "gold_answer": "Modernism",
+    "context": [
+      {"title": "The Metamorphosis", "text": "The Metamorphosis is a novella written by Franz Kafka which was first published in 1915. One of Kafka's best-known works, it tells the story of salesman Gregor Samsa who wakes one morning to find himself transformed into a huge insect."},
+      {"title": "Franz Kafka", "text": "Franz Kafka was a German-speaking Bohemian novelist and short-story writer, widely regarded as one of the major figures of 20th-century literature. His work is strongly associated with the Modernism literary movement."}
+    ]
+  },
+  {
+    "qid": "hp33",
+    "difficulty": "easy",
+    "question": "What is the nickname of the team that won the first Super Bowl?",
+    "gold_answer": "The Packers",
+    "context": [
+      {"title": "Super Bowl I", "text": "The First AFL–NFL World Championship Game, known retroactively as Super Bowl I, was played on January 15, 1967. The National Football League (NFL) champion Green Bay Packers defeated the American Football League (AFL) champion Kansas City Chiefs."},
+      {"title": "Green Bay Packers", "text": "The Green Bay Packers are a professional American football team based in Green Bay, Wisconsin. They compete in the NFL as a member club of the NFC North division. They are commonly known as the Packers."}
+    ]
+  },
+  {
+    "qid": "hp34",
+    "difficulty": "medium",
+    "question": "Who is the CEO of the company that acquired GitHub in 2018?",
+    "gold_answer": "Satya Nadella",
+    "context": [
+      {"title": "GitHub", "text": "GitHub, Inc. is a provider of Internet hosting for software development and version control using Git. It offers the distributed version control and source code management functionality of Git. In 2018, Microsoft acquired GitHub for $7.5 billion."},
+      {"title": "Microsoft", "text": "Microsoft Corporation is an American multinational technology corporation which produces computer software, consumer electronics, personal computers, and related services. Satya Nadella has served as its CEO since 2014."}
+    ]
+  },
+  {
+    "qid": "hp35",
+    "difficulty": "hard",
+    "question": "What currency is used in the country where the headquarters of the European Central Bank is located?",
+    "gold_answer": "Euro",
+    "context": [
+      {"title": "European Central Bank", "text": "The European Central Bank (ECB) is the prime component of the Eurosystem and the European System of Central Banks. It is one of the seven institutions of the European Union. Its headquarters are located in Frankfurt, Germany."},
+      {"title": "Germany", "text": "Germany, officially the Federal Republic of Germany, is a country in Central Europe. It is a founding member of the European Union and uses the Euro as its official currency."}
+    ]
+  },
+  {
+    "qid": "hp36",
+    "difficulty": "easy",
+    "question": "Which organ is primarily affected by the disease discovered by Alois Alzheimer?",
+    "gold_answer": "Brain",
+    "context": [
+      {"title": "Alois Alzheimer", "text": "Alois Alzheimer was a German psychiatrist and neuropathologist and a colleague of Emil Kraepelin. He is credited with identifying the first published case of 'presenile dementia', which Kraepelin later identified as Alzheimer's disease."},
+      {"title": "Alzheimer's disease", "text": "Alzheimer's disease is a neurodegenerative disease that usually starts slowly and progressively worsens. It is the cause of 60–70% of cases of dementia. The disease process is associated with plaques and neurofibrillary tangles in the brain."}
+    ]
+  },
+  {
+    "qid": "hp37",
+    "difficulty": "medium",
+    "question": "What is the core text of the religion founded by Siddhartha Gautama?",
+    "gold_answer": "Tripitaka",
+    "context": [
+      {"title": "Siddhartha Gautama", "text": "Siddhartha Gautama, most commonly referred to as the Buddha, was a wandering ascetic and religious teacher who lived in South Asia during the 6th or 5th century BCE. He is the founder of Buddhism."},
+      {"title": "Buddhism", "text": "Buddhism is an Indian religion or philosophical tradition based on a series of original teachings attributed to Gautama Buddha. The traditional core texts of Buddhism are known as the Tripitaka or Pali Canon."}
+    ]
+  },
+  {
+    "qid": "hp38",
+    "difficulty": "hard",
+    "question": "Who played the lead character in the movie directed by Christopher Nolan about dream infiltration?",
+    "gold_answer": "Leonardo DiCaprio",
+    "context": [
+      {"title": "Inception", "text": "Inception is a 2010 science fiction action film written and directed by Christopher Nolan, who also produced the film with Emma Thomas. The film stars a professional thief who steals information by infiltrating the subconscious of his targets."},
+      {"title": "Cobb (Inception)", "text": "Dom Cobb is the main protagonist of the 2010 film Inception. He is an extractor, an individual who performs corporate espionage using experimental military technology to infiltrate the subconscious of his targets. He is portrayed by Leonardo DiCaprio."}
+    ]
+  },
+  {
+    "qid": "hp39",
+    "difficulty": "easy",
+    "question": "What empire was ruled by the leader who was assassinated on the Ides of March?",
+    "gold_answer": "Roman Republic",
+    "context": [
+      {"title": "Julius Caesar", "text": "Gaius Julius Caesar was a Roman general and statesman. A member of the First Triumvirate, Caesar led the Roman armies in the Gallic Wars before defeating his political rival Pompey in a civil war. He was assassinated on the Ides of March (15 March) 44 BC."},
+      {"title": "Assassination of Julius Caesar", "text": "The assassination of Julius Caesar was the result of a conspiracy by many Roman senators led by Gaius Cassius Longinus and Marcus Junius Brutus. Caesar was the dictator of the Roman Republic at the time."}
+    ]
+  },
+  {
+    "qid": "hp40",
+    "difficulty": "medium",
+    "question": "What type of star is located at the center of the solar system studied by Nicolaus Copernicus?",
+    "gold_answer": "Yellow dwarf",
+    "context": [
+      {"title": "Nicolaus Copernicus", "text": "Nicolaus Copernicus was a Renaissance polymath, active as a mathematician, astronomer, and Catholic canon, who formulated a model of the universe that placed the Sun rather than Earth at its center."},
+      {"title": "Sun", "text": "The Sun is the star at the center of the Solar System. It is a nearly perfect ball of hot plasma. The Sun is a G-type main-sequence star, informally referred to as a yellow dwarf."}
+    ]
+  },
+  {
+    "qid": "hp41",
+    "difficulty": "hard",
+    "question": "What mountain range borders the desert where the city of Las Vegas is located?",
+    "gold_answer": "Sierra Nevada",
+    "context": [
+      {"title": "Las Vegas", "text": "Las Vegas is the 26th-most populous city in the United States and the most populous city in the state of Nevada. The city anchors the Las Vegas Valley metropolitan area and is situated within the greater Mojave Desert."},
+      {"title": "Mojave Desert", "text": "The Mojave Desert is an arid rain-shadow desert and the driest desert in North America. It is located primarily within southeastern California and southern Nevada, bounded by the Sierra Nevada mountain range to the west."}
+    ]
+  },
+  {
+    "qid": "hp42",
+    "difficulty": "easy",
+    "question": "What is the nationality of the composer who wrote the opera 'The Magic Flute'?",
+    "gold_answer": "Austrian",
+    "context": [
+      {"title": "The Magic Flute", "text": "The Magic Flute is an opera in two acts by Wolfgang Amadeus Mozart to a German libretto by Emanuel Schikaneder. The work is in the form of a Singspiel, a popular form during the time it was written."},
+      {"title": "Wolfgang Amadeus Mozart", "text": "Wolfgang Amadeus Mozart, baptised as Johannes Chrysostomus Wolfgangus Theophilus Mozart, was a prolific and influential Austrian composer of the Classical period. He composed over 600 works."}
+    ]
+  },
+  {
+    "qid": "hp43",
+    "difficulty": "medium",
+    "question": "How many Grand Slam singles titles has the Spanish tennis player known as the 'King of Clay' won?",
+    "gold_answer": "22",
+    "context": [
+      {"title": "Rafael Nadal", "text": "Rafael Nadal Parera is a Spanish professional tennis player. He is widely regarded as one of the greatest tennis players of all time and is universally known as the 'King of Clay' due to his unprecedented success on clay courts."},
+      {"title": "Rafael Nadal career statistics", "text": "Over the course of his illustrious career, Rafael Nadal has won a record 14 French Open titles. In total, he has secured 22 Grand Slam men's singles titles, making him one of the most successful players in history."}
+    ]
+  },
+  {
+    "qid": "hp44",
+    "difficulty": "hard",
+    "question": "Who designed the operating system kernel that Android is based on?",
+    "gold_answer": "Linus Torvalds",
+    "context": [
+      {"title": "Android (operating system)", "text": "Android is a mobile operating system based on a modified version of the Linux kernel and other open-source software, designed primarily for touchscreen mobile devices such as smartphones and tablets."},
+      {"title": "Linux kernel", "text": "The Linux kernel is a free and open-source, monolithic, modular, multitasking, Unix-like operating system kernel. It was originally authored in 1991 by Linus Torvalds for his i386-based PC."}
+    ]
+  },
+  {
+    "qid": "hp45",
+    "difficulty": "easy",
+    "question": "Who founded the e-commerce company headquartered in Seattle that started as an online bookstore?",
+    "gold_answer": "Jeff Bezos",
+    "context": [
+      {"title": "Amazon (company)", "text": "Amazon.com, Inc. is an American multinational technology company which focuses on e-commerce, cloud computing, digital streaming, and artificial intelligence. It was founded by Jeff Bezos in Bellevue, Washington, on July 5, 1994, originally as an online bookstore."},
+      {"title": "Headquarters of Amazon", "text": "The headquarters of Amazon are located in Seattle, Washington. The complex consists of more than 40 buildings spread out across the South Lake Union, Denny Triangle, and Downtown neighborhoods of the city."}
+    ]
+  },
+  {
+    "qid": "hp46",
+    "difficulty": "medium",
+    "question": "What is the common name for the condition caused by an extra copy of chromosome 21?",
+    "gold_answer": "Down syndrome",
+    "context": [
+      {"title": "Chromosome 21", "text": "Chromosome 21 is one of the 23 pairs of chromosomes in humans. People normally have two copies of this chromosome. Trisomy 21 is a genetic disorder caused by the presence of all or part of a third copy of chromosome 21."},
+      {"title": "Down syndrome", "text": "Down syndrome, also known as trisomy 21, is a genetic disorder caused by the presence of all or part of a third copy of chromosome 21. It is usually associated with physical growth delays, mild to moderate intellectual disability, and characteristic facial features."}
+    ]
+  },
+  {
+    "qid": "hp47",
+    "difficulty": "hard",
+    "question": "What is the English translation of the core concept 'Wu wei' in the religion founded by Laozi?",
+    "gold_answer": "Inaction or effortless action",
+    "context": [
+      {"title": "Laozi", "text": "Laozi, also romanized as Lao Tzu, was a semi-legendary ancient Chinese philosopher, author of the Tao Te Ching, the foundational text of Taoism, a religion and philosophy heavily practiced in China."},
+      {"title": "Wu wei", "text": "Wu wei is an important concept in Taoism that literally means non-action or non-doing. In the Tao Te Ching, Laozi explains that beings that are wholly in harmony with the Tao behave in a completely natural, uncontrived way. It is often translated as inaction or effortless action."}
+    ]
+  },
+  {
+    "qid": "hp48",
+    "difficulty": "easy",
+    "question": "Who wrote the dystopian novel '1984'?",
+    "gold_answer": "George Orwell",
+    "context": [
+      {"title": "Nineteen Eighty-Four", "text": "Nineteen Eighty-Four (also stylised as 1984) is a dystopian social science fiction novel and cautionary tale written by English writer George Orwell. It was published on 8 June 1949 by Secker & Warburg as Orwell's ninth and final book completed in his lifetime."},
+      {"title": "George Orwell", "text": "Eric Arthur Blair, known by his pen name George Orwell, was an English novelist, essayist, journalist, and critic. His work is characterised by lucid prose, social criticism, opposition to totalitarianism, and support of democratic socialism."}
+    ]
+  },
+  {
+    "qid": "hp49",
+    "difficulty": "medium",
+    "question": "What historical period did the King of England known for having six wives belong to?",
+    "gold_answer": "Tudor period",
+    "context": [
+      {"title": "Henry VIII", "text": "Henry VIII was King of England from 1509 until his death in 1547. He is best known for his six marriages, and, in particular, his efforts to have his first marriage to Catherine of Aragon annulled."},
+      {"title": "House of Tudor", "text": "The House of Tudor was an English royal house of Welsh origin, descended from the Tudors of Penmynydd. Tudor monarchs ruled the Kingdom of England and its realms. Henry VIII was the second monarch of the Tudor period."}
+    ]
+  },
+  {
+    "qid": "hp50",
+    "difficulty": "hard",
+    "question": "What is the chemical formula for the compound essential to life that expands when it freezes?",
+    "gold_answer": "H2O",
+    "context": [
+      {"title": "Water", "text": "Water is an inorganic, transparent, tasteless, odorless, and nearly colorless chemical substance, which is the main constituent of Earth's hydrosphere and the fluids of all known living organisms. It has the unusual property of expanding when it freezes."},
+      {"title": "Properties of water", "text": "The chemical formula of water is H2O, meaning that each of its molecules contains one oxygen and two hydrogen atoms, connected by covalent bonds. This molecular structure gives it unique chemical properties."}
+    ]
+  },
+  {
+    "qid": "hp51",
+    "difficulty": "easy",
+    "question": "What ocean is the island country of Madagascar located in?",
+    "gold_answer": "Indian Ocean",
+    "context": [
+      {"title": "Madagascar", "text": "Madagascar, officially the Republic of Madagascar, is an island country comprising the island of Madagascar and numerous smaller peripheral islands. It is situated off the southeastern coast of Africa."},
+      {"title": "Geography of Madagascar", "text": "At 592,800 square kilometres, Madagascar is the world's 46th largest country and the fourth-largest island in the world. It is completely surrounded by the Indian Ocean."}
+    ]
+  },
+  {
+    "qid": "hp52",
+    "difficulty": "medium",
+    "question": "Who painted 'The Last Supper' housed in the convent of Santa Maria delle Grazie?",
+    "gold_answer": "Leonardo da Vinci",
+    "context": [
+      {"title": "The Last Supper (Leonardo)", "text": "The Last Supper is a mural painting by the Italian High Renaissance artist Leonardo da Vinci, dated to c. 1495–1498. The painting represents the scene of the Last Supper of Jesus with the Twelve Apostles."},
+      {"title": "Santa Maria delle Grazie", "text": "Santa Maria delle Grazie is a church and Dominican convent in Milan, northern Italy, and a UNESCO World Heritage Site. The church contains the mural of The Last Supper by Leonardo da Vinci in the refectory of the convent."}
+    ]
+  },
+  {
+    "qid": "hp53",
+    "difficulty": "hard",
+    "question": "How many players are on the ice for one team during regular play in the league where Wayne Gretzky spent most of his career?",
+    "gold_answer": "Six",
+    "context": [
+      {"title": "Wayne Gretzky", "text": "Wayne Douglas Gretzky is a Canadian former professional ice hockey player and former head coach. He played 20 seasons in the National Hockey League (NHL) for four teams from 1979 to 1999 and is the leading goal scorer in NHL history."},
+      {"title": "Ice hockey", "text": "Ice hockey is a contact winter team sport played on ice skates, usually on a rink with lines and a net. In standard NHL rules, each team has six players on the ice at a time: three forwards, two defensemen, and one goaltender."}
+    ]
+  },
+  {
+    "qid": "hp54",
+    "difficulty": "easy",
+    "question": "What is the name of the programming language developed by Apple in 2014?",
+    "gold_answer": "Swift",
+    "context": [
+      {"title": "Swift (programming language)", "text": "Swift is a general-purpose, multi-paradigm, compiled programming language created by Apple Inc. and the open-source community. It was first released in 2014 as a replacement for Objective-C."},
+      {"title": "Apple Inc.", "text": "Apple Inc. is an American multinational technology company. Besides hardware, the company has developed several software platforms and programming languages, including Swift, to build apps for iOS, macOS, watchOS, and tvOS."}
+    ]
+  },
+  {
+    "qid": "hp55",
+    "difficulty": "medium",
+    "question": "Who is the founder of the multinational conglomerate headquartered in Omaha, Nebraska?",
+    "gold_answer": "Warren Buffett",
+    "context": [
+      {"title": "Berkshire Hathaway", "text": "Berkshire Hathaway is an American multinational conglomerate holding company headquartered in Omaha, Nebraska, United States. The company wholly owns GEICO, Duracell, Dairy Queen, BNSF, and Lubrizol."},
+      {"title": "Warren Buffett", "text": "Warren Edward Buffett is an American business magnate, investor, and philanthropist. He is currently the chairman and CEO of Berkshire Hathaway. As a result of his investment success, Buffett is one of the best-known investors in the world."}
+    ]
+  },
+  {
+    "qid": "hp56",
+    "difficulty": "hard",
+    "question": "Which organ produces the hormone discovered by Frederick Banting that regulates blood sugar?",
+    "gold_answer": "Pancreas",
+    "context": [
+      {"title": "Frederick Banting", "text": "Sir Frederick Grant Banting was a Canadian medical scientist, physician, painter, and Nobel laureate noted as the co-discoverer of insulin and its therapeutic potential."},
+      {"title": "Insulin", "text": "Insulin is a peptide hormone produced by beta cells of the pancreatic islets. It is considered to be the main anabolic hormone of the body. It regulates the metabolism of carbohydrates, fats and protein by promoting the absorption of glucose from the blood into liver, fat and skeletal muscle cells."}
+    ]
+  },
+  {
+    "qid": "hp57",
+    "difficulty": "easy",
+    "question": "Who wrote 'The Republic', a Socratic dialogue concerning justice?",
+    "gold_answer": "Plato",
+    "context": [
+      {"title": "The Republic (Plato)", "text": "The Republic is a Socratic dialogue, authored by Plato around 375 BC, concerning justice, the order and character of the just city-state, and the just man."},
+      {"title": "Plato", "text": "Plato was an Athenian philosopher during the Classical period in Ancient Greece, founder of the Platonist school of thought and the Academy, the first institution of higher learning in the Western world."}
+    ]
+  },
+  {
+    "qid": "hp58",
+    "difficulty": "medium",
+    "question": "Who directed the 1994 film starring Tom Hanks as a slow-witted man from Alabama?",
+    "gold_answer": "Robert Zemeckis",
+    "context": [
+      {"title": "Forrest Gump", "text": "Forrest Gump is a 1994 American comedy-drama film directed by Robert Zemeckis and written by Eric Roth. It is based on the 1986 novel of the same name by Winston Groom."},
+      {"title": "Tom Hanks", "text": "Thomas Jeffrey Hanks is an American actor and filmmaker. He won the Academy Award for Best Actor for his role as a slow-witted but kind-hearted man from Alabama in the film Forrest Gump."}
+    ]
+  },
+  {
+    "qid": "hp59",
+    "difficulty": "hard",
+    "question": "What modern-day country is the location of the ancient city where Alexander the Great died?",
+    "gold_answer": "Iraq",
+    "context": [
+      {"title": "Alexander the Great", "text": "Alexander III of Macedon, commonly known as Alexander the Great, was a king of the ancient Greek kingdom of Macedon. He spent most of his ruling years on an unprecedented military campaign through Asia and northeast Africa. He died in the city of Babylon in 323 BC."},
+      {"title": "Babylon", "text": "Babylon was the capital city of the ancient Babylonian empire, which itself is a term referring to either of two separate empires in the Mesopotamian area in antiquity. Its ruins are located in present-day Hillah, Babil Governorate, Iraq."}
+    ]
+  },
+  {
+    "qid": "hp60",
+    "difficulty": "easy",
+    "question": "What planet is known as the Red Planet and has a moon named Phobos?",
+    "gold_answer": "Mars",
+    "context": [
+      {"title": "Mars", "text": "Mars is the fourth planet from the Sun and the second-smallest planet in the Solar System. In English, Mars carries the name of the Roman god of war and is often referred to as the 'Red Planet' due to the effect of the iron oxide prevalent on its surface."},
+      {"title": "Phobos (moon)", "text": "Phobos is the innermost and larger of the two natural satellites of Mars, the other being Deimos. Both moons were discovered in 1877 by American astronomer Asaph Hall."}
+    ]
+  },
+  {
+    "qid": "hp61",
+    "difficulty": "medium",
+    "question": "What is the capital of the country where the Great Barrier Reef is located?",
+    "gold_answer": "Canberra",
+    "context": [
+      {"title": "Great Barrier Reef", "text": "The Great Barrier Reef is the world's largest coral reef system composed of over 2,900 individual reefs and 900 islands. The reef is located in the Coral Sea, off the coast of Queensland, Australia."},
+      {"title": "Australia", "text": "Australia, officially the Commonwealth of Australia, is a sovereign country comprising the mainland of the Australian continent, the island of Tasmania, and numerous smaller islands. Its capital city is Canberra."}
+    ]
+  },
+  {
+    "qid": "hp62",
+    "difficulty": "hard",
+    "question": "Which Spanish artist created the painting 'Guernica' in response to the bombing of a Basque town?",
+    "gold_answer": "Pablo Picasso",
+    "context": [
+      {"title": "Guernica (Picasso)", "text": "Guernica is a large 1937 oil painting on canvas by Spanish artist Pablo Picasso. It is one of his best-known works, regarded by many art critics as the most moving and powerful anti-war painting in history."},
+      {"title": "Bombing of Guernica", "text": "The bombing of Guernica was an aerial bombing of the Basque town of Guernica during the Spanish Civil War. It was carried out at the behest of Francisco Franco's rebel Nationalist faction by its allies. The event inspired Picasso's famous mural."}
+    ]
+  },
+  {
+    "qid": "hp63",
+    "difficulty": "easy",
+    "question": "What is the nationality of the golfer who won the Masters Tournament in 1997?",
+    "gold_answer": "American",
+    "context": [
+      {"title": "Tiger Woods", "text": "Eldrick Tont 'Tiger' Woods is an American professional golfer. He is tied for first in PGA Tour wins, ranks second in men's major championships, and holds numerous golf records."},
+      {"title": "1997 Masters Tournament", "text": "The 1997 Masters Tournament was the 61st Masters Tournament, held April 10–13 at Augusta National Golf Club in Augusta, Georgia. Tiger Woods won his first major championship by 12 strokes."}
+    ]
+  },
+  {
+    "qid": "hp64",
+    "difficulty": "medium",
+    "question": "Who invented the World Wide Web while working at CERN?",
+    "gold_answer": "Tim Berners-Lee",
+    "context": [
+      {"title": "World Wide Web", "text": "The World Wide Web (WWW), commonly known as the Web, is an information system where documents and other web resources are identified by Uniform Resource Locators (URLs). It was invented by an English computer scientist while working at CERN in 1989."},
+      {"title": "Tim Berners-Lee", "text": "Sir Timothy John Berners-Lee, also known as TimBL, is an English computer scientist best known as the inventor of the World Wide Web. He is a Professorial Fellow of Computer Science at the University of Oxford."}
+    ]
+  },
+  {
+    "qid": "hp65",
+    "difficulty": "hard",
+    "question": "What is the primary product of the American company originally incorporated as 'Computing-Tabulating-Recording Company'?",
+    "gold_answer": "Computers and technology",
+    "context": [
+      {"title": "IBM", "text": "International Business Machines Corporation (IBM) is an American multinational technology corporation headquartered in Armonk, New York. The company began in 1911, founded in Endicott, New York, by trust businessman Charles Ranlett Flint."},
+      {"title": "Computing-Tabulating-Recording Company", "text": "The Computing-Tabulating-Recording Company (CTR) was a holding company of manufacturers of record-keeping and measuring systems. In 1924, CTR was renamed to International Business Machines (IBM), known today for its computers and enterprise technology."}
+    ]
+  },
+  {
+    "qid": "hp66",
+    "difficulty": "easy",
+    "question": "What is the medical term for the disease characterized by the demyelination of the central nervous system?",
+    "gold_answer": "Multiple sclerosis",
+    "context": [
+      {"title": "Multiple sclerosis", "text": "Multiple sclerosis (MS) is a demyelinating disease in which the insulating covers of nerve cells in the brain and spinal cord are damaged. This damage disrupts the ability of parts of the nervous system to transmit signals."},
+      {"title": "Demyelinating disease", "text": "A demyelinating disease is any condition that results in damage to the protective covering (myelin sheath) that surrounds nerve fibers in your brain, optic nerves and spinal cord. The most common of these is multiple sclerosis."}
+    ]
+  },
+  {
+    "qid": "hp67",
+    "difficulty": "medium",
+    "question": "Who is the author of the existentialist philosophical essay 'The Myth of Sisyphus'?",
+    "gold_answer": "Albert Camus",
+    "context": [
+      {"title": "The Myth of Sisyphus", "text": "The Myth of Sisyphus is a 1942 philosophical essay by Albert Camus. The English translation by Justin O'Brien was first published in 1955. In the essay, Camus introduces his philosophy of the absurd."},
+      {"title": "Albert Camus", "text": "Albert Camus was a French philosopher, author, and journalist. He won the Nobel Prize in Literature at the age of 44 in 1957. His works include The Stranger, The Plague, and The Myth of Sisyphus."}
+    ]
+  },
+  {
+    "qid": "hp68",
+    "difficulty": "hard",
+    "question": "What is the name of the fictional continent where the 'A Song of Ice and Fire' series predominantly takes place?",
+    "gold_answer": "Westeros",
+    "context": [
+      {"title": "A Song of Ice and Fire", "text": "A Song of Ice and Fire is a series of epic fantasy novels by the American novelist and screenwriter George R. R. Martin. The first volume of the series, A Game of Thrones, was published in 1996."},
+      {"title": "World of A Song of Ice and Fire", "text": "The fictional world of A Song of Ice and Fire is divided into several continents. The main setting for the vast majority of the story is the westernmost continent known as Westeros, which is politically unified under the Seven Kingdoms."}
+    ]
+  },
+  {
+    "qid": "hp69",
+    "difficulty": "easy",
+    "question": "Who was the first President of the United States to be impeached?",
+    "gold_answer": "Andrew Johnson",
+    "context": [
+      {"title": "Impeachment in the United States", "text": "Impeachment in the United States is the process by which a legislature brings charges against a civil officer of government for crimes alleged to have been committed. Three U.S. presidents have been impeached: Andrew Johnson, Bill Clinton, and Donald Trump."},
+      {"title": "Andrew Johnson", "text": "Andrew Johnson was the 17th president of the United States, serving from 1865 to 1869. He assumed the presidency following the assassination of Abraham Lincoln. In 1868, he became the first president to be impeached by the House of Representatives."}
+    ]
+  },
+  {
+    "qid": "hp70",
+    "difficulty": "medium",
+    "question": "What principle of quantum mechanics was formulated by Werner Heisenberg in 1927?",
+    "gold_answer": "Uncertainty principle",
+    "context": [
+      {"title": "Werner Heisenberg", "text": "Werner Karl Heisenberg was a German theoretical physicist and one of the key pioneers of quantum mechanics. He published his work in 1925 in a breakthrough paper. He is best known for a fundamental principle of quantum mechanics."},
+      {"title": "Uncertainty principle", "text": "In quantum mechanics, the uncertainty principle (also known as Heisenberg's uncertainty principle) is any of a variety of mathematical inequalities asserting a fundamental limit to the precision with which certain pairs of physical properties of a particle can be known."}
+    ]
+  },
+  {
+    "qid": "hp71",
+    "difficulty": "hard",
+    "question": "What mountain range spans the country whose capital is Santiago?",
+    "gold_answer": "The Andes",
+    "context": [
+      {"title": "Santiago", "text": "Santiago, also known as Santiago de Chile, is the capital and largest city of Chile as well as one of the largest cities in the Americas. It is located in the country's central valley."},
+      {"title": "Geography of Chile", "text": "Chile is a long, narrow country stretching along South America's western edge, with more than 6,000 km of Pacific Ocean coastline. Its eastern border is entirely formed by the Andes mountain range, which spans the length of the country."}
+    ]
+  },
+  {
+    "qid": "hp72",
+    "difficulty": "easy",
+    "question": "Who composed the ballet 'The Nutcracker'?",
+    "gold_answer": "Pyotr Ilyich Tchaikovsky",
+    "context": [
+      {"title": "The Nutcracker", "text": "The Nutcracker is an 1892 two-act ballet, originally choreographed by Marius Petipa and Lev Ivanov with a score by Russian composer Pyotr Ilyich Tchaikovsky. The libretto is adapted from E. T. A. Hoffmann's story."},
+      {"title": "Pyotr Ilyich Tchaikovsky", "text": "Pyotr Ilyich Tchaikovsky was a Russian composer of the Romantic period. He was the first Russian composer whose music made a lasting impression internationally. His works include Swan Lake, The Sleeping Beauty, and The Nutcracker."}
+    ]
+  },
+  {
+    "qid": "hp73",
+    "difficulty": "medium",
+    "question": "How many times did the Brazilian football legend Pelé win the FIFA World Cup?",
+    "gold_answer": "Three",
+    "context": [
+      {"title": "Pelé", "text": "Edson Arantes do Nascimento, better known by his nickname Pelé, was a Brazilian professional footballer who played as a forward. Regarded as one of the greatest players of all time, he achieved tremendous success with the Brazil national team."},
+      {"title": "Pelé's World Cup record", "text": "During his international career, Pelé won three FIFA World Cups: 1958, 1962 and 1970, the only player to do so. He was the youngest player to win a World Cup in 1958."}
+    ]
+  },
+  {
+    "qid": "hp74",
+    "difficulty": "hard",
+    "question": "What company acquired the virtual reality startup Oculus VR in 2014?",
+    "gold_answer": "Meta (Facebook)",
+    "context": [
+      {"title": "Oculus VR", "text": "Oculus was an American brand of virtual reality hardware and software products developed by Meta Platforms. Oculus VR was founded by Palmer Luckey, Brendan Iribe, Michael Antonov and Nate Mitchell in 2012 in Irvine, California."},
+      {"title": "Meta Platforms", "text": "Meta Platforms, Inc., doing business as Meta and formerly named Facebook, Inc., is an American multinational technology conglomerate based in Menlo Park, California. In March 2014, Facebook acquired Oculus VR for $2 billion."}
+    ]
+  },
+  {
+    "qid": "hp75",
+    "difficulty": "easy",
+    "question": "Who was the female Prime Minister of the United Kingdom known as the 'Iron Lady'?",
+    "gold_answer": "Margaret Thatcher",
+    "context": [
+      {"title": "Margaret Thatcher", "text": "Margaret Hilda Thatcher, Baroness Thatcher, was a British stateswoman who served as Prime Minister of the United Kingdom from 1979 to 1990 and Leader of the Conservative Party from 1975 to 1990. She was the longest-serving British prime minister of the 20th century."},
+      {"title": "Iron Lady", "text": "The 'Iron Lady' is a nickname that has frequently been used to describe female heads of government around the world. The term was most famously applied to Margaret Thatcher, a Soviet journalist dubbing her the 'Iron Lady' after her uncompromising politics."}
+    ]
+  },
+  {
+    "qid": "hp76",
+    "difficulty": "medium",
+    "question": "What part of the cell contains the genetic material discovered by Rosalind Franklin?",
+    "gold_answer": "Nucleus",
+    "context": [
+      {"title": "Rosalind Franklin", "text": "Rosalind Elsie Franklin was an English chemist and X-ray crystallographer whose work was central to the understanding of the molecular structures of DNA, RNA, viruses, coal, and graphite."},
+      {"title": "DNA", "text": "Deoxyribonucleic acid (DNA) is a polymer composed of two polynucleotide chains that coil around each other to form a double helix. In eukaryotic cells, most DNA is located in the cell nucleus, where it forms chromosomes."}
+    ]
+  },
+  {
+    "qid": "hp77",
+    "difficulty": "hard",
+    "question": "What is the largest desert in the continent where the Nile river flows?",
+    "gold_answer": "Sahara",
+    "context": [
+      {"title": "Nile", "text": "The Nile is a major north-flowing river in northeastern Africa. It flows into the Mediterranean Sea. The Nile is the longest river in Africa and has historically been considered the longest river in the world."},
+      {"title": "Sahara", "text": "The Sahara is a desert on the African continent. With an area of 9,200,000 square kilometres, it is the largest hot desert in the world and the third-largest desert overall, smaller only than the deserts of Antarctica and the northern Arctic."}
+    ]
+  },
+  {
+    "qid": "hp78",
+    "difficulty": "easy",
+    "question": "Who sculpted the marble statue of David housed in the Galleria dell'Accademia?",
+    "gold_answer": "Michelangelo",
+    "context": [
+      {"title": "David (Michelangelo)", "text": "David is a masterpiece of Renaissance sculpture created in marble between 1501 and 1504 by the Italian artist Michelangelo. David is a 5.17-metre marble statue of the Biblical figure David, a favoured subject in the art of Florence."},
+      {"title": "Galleria dell'Accademia", "text": "The Galleria dell'Accademia di Firenze, or 'Gallery of the Academy of Florence', is an art museum in Florence, Italy. It is best known as the home of Michelangelo's sculpture David, which has been housed there since 1873."}
+    ]
+  },
+  {
+    "qid": "hp79",
+    "difficulty": "medium",
+    "question": "Which country won the FIFA Women's World Cup in 2019?",
+    "gold_answer": "United States",
+    "context": [
+      {"title": "2019 FIFA Women's World Cup", "text": "The 2019 FIFA Women's World Cup was the eighth edition of the FIFA Women's World Cup. It took place between 7 June and 7 July 2019, with 52 matches staged in nine cities in France."},
+      {"title": "United States women's national soccer team", "text": "The United States women's national soccer team represents the United States in international women's soccer. They are the most successful team in women's soccer history, having won four World Cup titles, including the 2019 tournament in France."}
+    ]
+  },
+  {
+    "qid": "hp80",
+    "difficulty": "hard",
+    "question": "What operating system is developed by the company founded by Larry Page and Sergey Brin?",
+    "gold_answer": "Android (or ChromeOS)",
+    "context": [
+      {"title": "Larry Page", "text": "Lawrence Edward Page is an American business magnate, computer scientist and internet entrepreneur. He is best known for co-founding Google with Sergey Brin in 1998 while they were PhD students at Stanford University."},
+      {"title": "Google", "text": "Google LLC is an American multinational corporation and technology company focusing on online advertising, search engine technology, and consumer electronics. Google develops several operating systems, most notably the mobile OS Android."}
+    ]
+  },
+  {
+    "qid": "hp81",
+    "difficulty": "easy",
+    "question": "Who was the CEO of Tesla before Elon Musk?",
+    "gold_answer": "Martin Eberhard",
+    "context": [
+      {"title": "Tesla, Inc.", "text": "Tesla, Inc. is an American multinational automotive and clean energy company headquartered in Austin, Texas. It was incorporated in July 2003 by Martin Eberhard and Marc Tarpenning as Tesla Motors. Eberhard served as its original CEO."},
+      {"title": "Elon Musk", "text": "Elon Musk is a business magnate and investor. He invested in Tesla in 2004, becoming its chairman. In 2008, after Eberhard was ousted, Musk took over as the chief executive officer (CEO) of the company."}
+    ]
+  },
+  {
+    "qid": "hp82",
+    "difficulty": "medium",
+    "question": "What disease did John Snow study to establish the foundations of modern epidemiology?",
+    "gold_answer": "Cholera",
+    "context": [
+      {"title": "John Snow (physician)", "text": "John Snow was an English physician and a leader in the development of anaesthesia and medical hygiene. He is considered one of the founders of modern epidemiology, in part because of his work in tracing the source of a disease outbreak in Soho."},
+      {"title": "1854 Broad Street cholera outbreak", "text": "The 1854 Broad Street cholera outbreak was a severe outbreak of cholera that occurred in 1854 near Broad Street in the Soho district of London. John Snow's study of the outbreak led to the discovery that cholera is spread by contaminated water."}
+    ]
+  },
+  {
+    "qid": "hp83",
+    "difficulty": "hard",
+    "question": "Which ancient philosopher tutored the military leader who conquered the Persian Empire?",
+    "gold_answer": "Aristotle",
+    "context": [
+      {"title": "Aristotle", "text": "Aristotle was an Ancient Greek philosopher and polymath. His writings cover a broad range of subjects. At the request of Philip II of Macedon, he tutored his son, Alexander the Great, beginning in 343 BC."},
+      {"title": "Alexander the Great", "text": "Alexander III of Macedon was a king of the ancient Greek kingdom of Macedon. He was tutored by Aristotle until age 16. By the age of thirty, he had created one of the largest empires in history, eventually conquering the entire Persian Empire."}
+    ]
+  },
+  {
+    "qid": "hp84",
+    "difficulty": "easy",
+    "question": "Who starred as the protagonist in the 1999 sci-fi action film 'The Matrix'?",
+    "gold_answer": "Keanu Reeves",
+    "context": [
+      {"title": "The Matrix", "text": "The Matrix is a 1999 science fiction action film written and directed by the Wachowskis. It portrays a dystopian future in which humanity is unknowingly trapped inside a simulated reality. The film stars Keanu Reeves as the protagonist, Neo."},
+      {"title": "Keanu Reeves", "text": "Keanu Charles Reeves is a Canadian actor. Born in Beirut and raised in Toronto, he gained worldwide fame for his starring roles in several blockbuster franchises, including his iconic role as Neo in The Matrix series."}
+    ]
+  },
+  {
+    "qid": "hp85",
+    "difficulty": "medium",
+    "question": "What famous document was signed by King John of England in 1215?",
+    "gold_answer": "Magna Carta",
+    "context": [
+      {"title": "King John of England", "text": "John was King of England from 1199 until his death in 1216. He lost the Duchy of Normandy and most of his other French lands to King Philip II of France. Rebellious barons forced him to seal a historic charter in 1215."},
+      {"title": "Magna Carta", "text": "Magna Carta, meaning 'The Great Charter', is a royal charter of rights agreed to by King John of England at Runnymede, near Windsor, on 15 June 1215. It was drafted by the Archbishop of Canterbury to make peace between the unpopular king and a group of rebel barons."}
+    ]
+  },
+  {
+    "qid": "hp86",
+    "difficulty": "hard",
+    "question": "What type of elementary particle is the electron classified as?",
+    "gold_answer": "Lepton",
+    "context": [
+      {"title": "Electron", "text": "The electron is a subatomic particle with a negative one elementary electric charge. Electrons belong to the first generation of the lepton particle family, and are generally thought to be elementary particles because they have no known components or substructure."},
+      {"title": "Lepton", "text": "A lepton is an elementary half-integer spin particle that does not undergo strong interactions. Two main classes of leptons exist: charged leptons (also known as the electron-like leptons), and neutral leptons (better known as neutrinos)."}
+    ]
+  },
+  {
+    "qid": "hp87",
+    "difficulty": "easy",
+    "question": "What is the capital of the country that features a maple leaf on its flag?",
+    "gold_answer": "Ottawa",
+    "context": [
+      {"title": "Flag of Canada", "text": "The National Flag of Canada, often simply referred to as the Canadian flag, or unofficially as the Maple Leaf, consists of a red field with a white square at its centre in the ratio of 1:2:1, in which is featured a stylized, red, 11-pointed maple leaf."},
+      {"title": "Canada", "text": "Canada is a country in North America. Its ten provinces and three territories extend from the Atlantic Ocean to the Pacific Ocean and northward into the Arctic Ocean. Its capital is Ottawa, and its three largest metropolitan areas are Toronto, Montreal, and Vancouver."}
+    ]
+  },
+  {
+    "qid": "hp88",
+    "difficulty": "medium",
+    "question": "Who painted the surrealist piece featuring melting clocks titled 'The Persistence of Memory'?",
+    "gold_answer": "Salvador Dalí",
+    "context": [
+      {"title": "The Persistence of Memory", "text": "The Persistence of Memory is a 1931 painting by artist Salvador Dalí and one of the most recognizable works of Surrealism. First shown at the Julien Levy Gallery in 1932, it features iconic melting pocket watches."},
+      {"title": "Salvador Dalí", "text": "Salvador Domingo Felipe Jacinto Dalí i Domènech, 1st Marquess of Dalí of Púbol, was a Spanish surrealist artist renowned for his technical skill, precise draftsmanship, and the striking and bizarre images in his work."}
+    ]
+  },
+  {
+    "qid": "hp89",
+    "difficulty": "hard",
+    "question": "Which city hosted the Summer Olympic Games in 2008?",
+    "gold_answer": "Beijing",
+    "context": [
+      {"title": "2008 Summer Olympics", "text": "The 2008 Summer Olympics, officially known as the Games of the XXIX Olympiad and commonly known as Beijing 2008, was an international multi-sport event held from 8 to 24 August 2008 in the capital city of China."},
+      {"title": "Beijing", "text": "Beijing is the capital of the People's Republic of China. It is one of the world's leading centers for culture, diplomacy and politics. In 2008, Beijing hosted the Summer Olympic Games, building the famous 'Bird's Nest' stadium for the event."}
+    ]
+  },
+  {
+    "qid": "hp90",
+    "difficulty": "easy",
+    "question": "What is the primary scripting language used to create interactive effects within web browsers?",
+    "gold_answer": "JavaScript",
+    "context": [
+      {"title": "JavaScript", "text": "JavaScript, often abbreviated as JS, is a programming language that is one of the core technologies of the World Wide Web, alongside HTML and CSS. As of 2022, 98% of websites use JavaScript on the client side for webpage behavior."},
+      {"title": "Client-side scripting", "text": "Client-side scripting is a class of computer programs on the web that are executed client-side, by the user's web browser, instead of server-side. JavaScript is the primary language used to write these scripts to create interactive web effects."}
+    ]
+  },
+  {
+    "qid": "hp91",
+    "difficulty": "medium",
+    "question": "Which American multinational finance corporation issues the 'Centurion Card'?",
+    "gold_answer": "American Express",
+    "context": [
+      {"title": "American Express", "text": "The American Express Company (Amex) is an American multinational corporation specializing in payment card services headquartered in New York City. The company is known for its charge cards, credit cards, and traveler's cheques businesses."},
+      {"title": "Centurion Card", "text": "The Centurion Card, formally the American Express Centurion Card and informally known as the Black Card, is an exclusive charge card issued by American Express. It is available by invitation only and is targeted toward ultra-high-net-worth individuals."}
+    ]
+  },
+  {
+    "qid": "hp92",
+    "difficulty": "hard",
+    "question": "What causes the infectious disease characterized by swollen salivary glands known as mumps?",
+    "gold_answer": "Mumps virus",
+    "context": [
+      {"title": "Mumps", "text": "Mumps is a viral disease caused by the mumps virus. Initial signs and symptoms often include fever, muscle pain, headache, poor appetite, and feeling generally unwell. This is then usually followed by painful swelling of one or both parotid salivary glands."},
+      {"title": "Mumps virus", "text": "Mumps virus (MuV) is the virus that causes mumps. It is a single-stranded, negative-sense RNA virus in the family Paramyxoviridae. Humans are the only known natural host for this highly contagious virus."}
+    ]
+  },
+  {
+    "qid": "hp93",
+    "difficulty": "easy",
+    "question": "Who is the primary author of the text that establishes the foundational beliefs of Islam?",
+    "gold_answer": "Muhammad (or God/Allah)",
+    "context": [
+      {"title": "Quran", "text": "The Quran is the central religious text of Islam, believed by Muslims to be a revelation from God. It is organized in 114 chapters. Muslims believe the Quran was orally revealed by God to the final prophet."},
+      {"title": "Muhammad", "text": "Muhammad was an Arab religious, social, and political leader and the founder of the world religion of Islam. According to Islamic doctrine, he was a prophet, divinely inspired to preach and confirm the monotheistic teachings of Adam, Abraham, Moses, Jesus, and other prophets."}
+    ]
+  },
+  {
+    "qid": "hp94",
+    "difficulty": "medium",
+    "question": "Who wrote the play featuring the characters Montague and Capulet?",
+    "gold_answer": "William Shakespeare",
+    "context": [
+      {"title": "Romeo and Juliet", "text": "Romeo and Juliet is a tragedy written by William Shakespeare early in his career about two young Italian star-crossed lovers whose deaths ultimately reconcile their feuding families, the Montagues and the Capulets."},
+      {"title": "William Shakespeare", "text": "William Shakespeare was an English playwright, poet, and actor, widely regarded as the greatest writer in the English language and the world's pre-eminent dramatist. His works include Hamlet, Macbeth, and Romeo and Juliet."}
+    ]
+  },
+  {
+    "qid": "hp95",
+    "difficulty": "hard",
+    "question": "Which war featured the siege of a city that was the capital of the Byzantine Empire?",
+    "gold_answer": "Fourth Crusade",
+    "context": [
+      {"title": "Constantinople", "text": "Constantinople was the capital city of the Roman Empire, the Byzantine Empire, the brief Crusader State known as the Latin Empire, and the Ottoman Empire. In 1204, it was besieged and sacked by crusader forces."},
+      {"title": "Sack of Constantinople", "text": "The Sack of Constantinople occurred in April 1204 and marked the culmination of the Fourth Crusade. Crusader armies captured, looted, and destroyed parts of Constantinople, the capital of the Byzantine Empire."}
+    ]
+  },
+  {
+    "qid": "hp96",
+    "difficulty": "easy",
+    "question": "What is the chemical symbol for the element that makes up most of the Earth's atmosphere?",
+    "gold_answer": "N",
+    "context": [
+      {"title": "Atmosphere of Earth", "text": "The atmosphere of Earth is the layer of gases, commonly known as air, retained by Earth's gravity, surrounding the planet and forming its planetary atmosphere. By volume, dry air contains 78.08% nitrogen, 20.95% oxygen, and 0.93% argon."},
+      {"title": "Nitrogen", "text": "Nitrogen is the chemical element with the symbol N and atomic number 7. At standard temperature and pressure, two atoms of the element bind to form dinitrogen, a colorless and odorless diatomic gas."}
+    ]
+  },
+  {
+    "qid": "hp97",
+    "difficulty": "medium",
+    "question": "What continent is the country with the longest coastline located on?",
+    "gold_answer": "North America",
+    "context": [
+      {"title": "List of countries by length of coastline", "text": "The coastline of a country is the length of its border with the ocean. The country with the longest total coastline in the world is Canada, with a coastline of 202,080 kilometres."},
+      {"title": "Canada", "text": "Canada is a country in North America. Its ten provinces and three territories extend from the Atlantic Ocean to the Pacific Ocean and northward into the Arctic Ocean, making it the world's second-largest country by total area."}
+    ]
+  },
+  {
+    "qid": "hp98",
+    "difficulty": "hard",
+    "question": "What art movement was founded by the poet Filippo Tommaso Marinetti in 1909?",
+    "gold_answer": "Futurism",
+    "context": [
+      {"title": "Futurism", "text": "Futurism was an artistic and social movement that originated in Italy in the early 20th century. It emphasized speed, technology, youth, violence, and objects such as the car, the airplane, and the industrial city."},
+      {"title": "Filippo Tommaso Marinetti", "text": "Filippo Tommaso Emilio Marinetti was an Italian poet, editor, art theorist, and founder of the Futurist movement. He was associated with the utopian and symbolist artistic and literary community Abbaye de Créteil between 1907 and 1908. He published the Manifesto of Futurism in 1909."}
+    ]
+  },
+  {
+    "qid": "hp99",
+    "difficulty": "easy",
+    "question": "In what sport did Michael Phelps win 23 Olympic gold medals?",
+    "gold_answer": "Swimming",
+    "context": [
+      {"title": "Michael Phelps", "text": "Michael Fred Phelps II is an American former competitive swimmer. He is the most successful and most decorated Olympian of all time, with a total of 28 medals. He holds the all-time records for Olympic gold medals (23)."},
+      {"title": "Swimming at the Summer Olympics", "text": "Swimming has been a sport at every modern Summer Olympics. It has been open to women since 1912. The United States has dominated the sport, led by legends like Michael Phelps and Mark Spitz."}
+    ]
+  },
+  {
+    "qid": "hp100",
+    "difficulty": "medium",
+    "question": "Who is the creator of the popular operating system known as Linux?",
+    "gold_answer": "Linus Torvalds",
+    "context": [
+      {"title": "Linux", "text": "Linux is a family of open-source Unix-like operating systems based on the Linux kernel, an operating system kernel first released on September 17, 1991, by a Finnish software engineer."},
+      {"title": "Linus Torvalds", "text": "Linus Benedict Torvalds is a Finnish-American software engineer who is the creator and, historically, the principal developer of the Linux kernel, which is the kernel for Linux operating systems and other operating systems such as Android."}
+    ]
+  },
+  {
+    "qid": "hp101",
+    "difficulty": "hard",
+    "question": "What is the headquarters location of the international financial institution created at the Bretton Woods conference?",
+    "gold_answer": "Washington, D.C.",
+    "context": [
+      {"title": "World Bank", "text": "The World Bank is an international financial institution that provides loans and grants to the governments of low- and middle-income countries for the purpose of pursuing capital projects. It was established along with the IMF at the 1944 Bretton Woods conference."},
+      {"title": "Headquarters of the World Bank", "text": "The World Bank Group is headquartered in Washington, D.C., United States. The main complex is located on H Street Northwest and houses the leadership of both the World Bank and the International Monetary Fund."}
+    ]
+  },
+  {
+    "qid": "hp102",
+    "difficulty": "easy",
+    "question": "Which organ of the human body produces bile to help digest fats?",
+    "gold_answer": "Liver",
+    "context": [
+      {"title": "Liver", "text": "The liver is a major organ only found in vertebrates which performs many essential biological functions such as detoxification of the organism, and the synthesis of proteins and biochemicals necessary for digestion and growth. It continuously produces bile."},
+      {"title": "Bile", "text": "Bile or gall is a dark-green-to-yellowish-brown fluid produced by the liver of most vertebrates that aids the digestion of lipids in the small intestine. In humans, bile is produced continuously by the liver and stored in the gallbladder."}
+    ]
+  },
+  {
+    "qid": "hp103",
+    "difficulty": "medium",
+    "question": "Who is the founder of the philosophical concept of the 'Categorical imperative'?",
+    "gold_answer": "Immanuel Kant",
+    "context": [
+      {"title": "Categorical imperative", "text": "The categorical imperative is the central philosophical concept in the deontological moral philosophy of Immanuel Kant. Introduced in Kant's 1785 Groundwork of the Metaphysics of Morals, it is defined as a way of evaluating motivations for action."},
+      {"title": "Immanuel Kant", "text": "Immanuel Kant was a German philosopher and one of the central Enlightenment thinkers. He wrote extensively on ethics, famously developing the concept of the categorical imperative, which asserts that morality is derived from rationality."}
+    ]
+  },
+  {
+    "qid": "hp104",
+    "difficulty": "hard",
+    "question": "Who won the Academy Award for Best Director for the 2019 South Korean film 'Parasite'?",
+    "gold_answer": "Bong Joon-ho",
+    "context": [
+      {"title": "Parasite (2019 film)", "text": "Parasite is a 2019 South Korean black comedy thriller film directed by Bong Joon-ho, who co-wrote the screenplay with Han Jin-won. It follows a poor family who scheme to become employed by a wealthy family."},
+      {"title": "92nd Academy Awards", "text": "The 92nd Academy Awards ceremony, presented by the Academy of Motion Picture Arts and Sciences, honored the best films of 2019. At this ceremony, Bong Joon-ho won Best Director, and Parasite became the first non-English language film to win Best Picture."}
+    ]
+  },
+  {
+    "qid": "hp105",
+    "difficulty": "easy",
+    "question": "Who was the first human to journey into outer space?",
+    "gold_answer": "Yuri Gagarin",
+    "context": [
+      {"title": "Yuri Gagarin", "text": "Yuri Alekseyevich Gagarin was a Soviet pilot and cosmonaut who became the first human to journey into outer space. Traveling in the Vostok 1 capsule, Gagarin completed one orbit of Earth on 12 April 1961."},
+      {"title": "Vostok 1", "text": "Vostok 1 was the first spaceflight of the Vostok programme and the first human spaceflight in history. The Vostok 3KA space capsule was launched from Baikonur Cosmodrome with Yuri Gagarin on board."}
+    ]
+  },
+  {
+    "qid": "hp106",
+    "difficulty": "medium",
+    "question": "What is the hardest naturally occurring substance found on Earth?",
+    "gold_answer": "Diamond",
+    "context": [
+      {"title": "Diamond", "text": "Diamond is a solid form of the element carbon with its atoms arranged in a crystal structure called diamond cubic. Because of its extremely rigid lattice, it has the highest hardness and thermal conductivity of any bulk material."},
+      {"title": "Mohs scale of mineral hardness", "text": "The Mohs scale of mineral hardness is a qualitative ordinal scale characterizing scratch resistance of various minerals. Diamond is at the top of the scale with a rating of 10, making it the hardest naturally occurring substance on Earth."}
+    ]
+  },
+  {
+    "qid": "hp107",
+    "difficulty": "hard",
+    "question": "What is the currency of the country located immediately north of the United States?",
+    "gold_answer": "Canadian dollar",
+    "context": [
+      {"title": "Canada", "text": "Canada is a country in North America. It is located in the northern part of the continent, immediately north of the contiguous United States. It is a highly developed country with a strong economy."},
+      {"title": "Canadian dollar", "text": "The Canadian dollar is the currency of Canada. It is abbreviated with the dollar sign $, or sometimes CA$, Can$ or C$ to distinguish it from other dollar-denominated currencies. It is divided into 100 cents."}
+    ]
+  },
+  {
+    "qid": "hp108",
+    "difficulty": "easy",
+    "question": "Who painted the portrait known as the Mona Lisa?",
+    "gold_answer": "Leonardo da Vinci",
+    "context": [
+      {"title": "Mona Lisa", "text": "The Mona Lisa is a half-length portrait painting by Italian artist Leonardo da Vinci. Considered an archetypal masterpiece of the Italian Renaissance, it has been described as the best known, the most visited, and the most written about work of art in the world."},
+      {"title": "Leonardo da Vinci", "text": "Leonardo di ser Piero da Vinci was an Italian polymath of the High Renaissance who was active as a painter, draughtsman, engineer, scientist, theorist, sculptor, and architect. He is famous for paintings like the Mona Lisa and The Last Supper."}
+    ]
+  }
+]
